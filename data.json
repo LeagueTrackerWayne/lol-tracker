@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-28",
- "updated": "2026-11-28 22:20",
+ "updated": "2026-11-28 23:00",
  "personen": [
   {
    "name": "Wayne",
@@ -362,11 +362,24 @@
       null
      ],
      "flex": [
-      "BRONZE I",
-      87,
+      "SILVER IV",
+      17,
       null
      ],
      "spiele": [
+      {
+       "t": 1795902959528,
+       "dur": 1533,
+       "q": "Flex",
+       "champ": "Ivern",
+       "k": 7,
+       "d": 1,
+       "a": 14,
+       "win": true,
+       "cs": 179,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1795877731178,
        "dur": 3129,
