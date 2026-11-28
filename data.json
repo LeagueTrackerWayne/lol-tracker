@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-28",
- "updated": "2026-11-28 23:00",
+ "updated": "2026-11-28 23:30",
  "personen": [
   {
    "name": "Wayne",
@@ -363,10 +363,23 @@
      ],
      "flex": [
       "SILVER IV",
-      17,
+      47,
       null
      ],
      "spiele": [
+      {
+       "t": 1795904830458,
+       "dur": 1390,
+       "q": "Flex",
+       "champ": "Sion",
+       "k": 4,
+       "d": 3,
+       "a": 14,
+       "win": true,
+       "cs": 188,
+       "pos": "JUNGLE",
+       "lp": 30
+      },
       {
        "t": 1795902959528,
        "dur": 1533,
