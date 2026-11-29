@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 18:15",
+ "updated": "2026-11-29 19:00",
  "personen": [
   {
    "name": "Wayne",
@@ -416,10 +416,23 @@
      ],
      "flex": [
       "SILVER IV",
-      37,
+      67,
       null
      ],
      "spiele": [
+      {
+       "t": 1795974913620,
+       "dur": 1822,
+       "q": "Flex",
+       "champ": "Diana",
+       "k": 4,
+       "d": 4,
+       "a": 8,
+       "win": true,
+       "cs": 204,
+       "pos": "JUNGLE",
+       "lp": 30
+      },
       {
        "t": 1795958382540,
        "dur": 2002,
