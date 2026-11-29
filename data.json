@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 16:50",
+ "updated": "2026-11-29 17:30",
  "personen": [
   {
    "name": "Wayne",
@@ -118,6 +118,19 @@
       "2026-12-27"
      ],
      "spiele": [
+      {
+       "t": 1795969551216,
+       "dur": 1921,
+       "q": "5er-Rangliste",
+       "champ": "Thresh",
+       "k": 1,
+       "d": 6,
+       "a": 22,
+       "win": false,
+       "cs": 27,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1795967073855,
        "dur": 1683,
@@ -250,8 +263,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND III",
-      18,
+      "DIAMOND IV",
+      80,
       null
      ],
      "id": "waynels#lol"
