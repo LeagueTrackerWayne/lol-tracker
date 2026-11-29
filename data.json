@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 15:50",
+ "updated": "2026-11-29 16:45",
  "personen": [
   {
    "name": "Wayne",
@@ -131,6 +131,19 @@
      ],
      "spiele": [
       {
+       "t": 1795967073855,
+       "dur": 1683,
+       "q": "5er-Rangliste",
+       "champ": "Leona",
+       "k": 1,
+       "d": 5,
+       "a": 5,
+       "win": false,
+       "cs": 38,
+       "pos": "UTILITY",
+       "lp": -35
+      },
+      {
        "t": 1795963707735,
        "dur": 2091,
        "q": "Flex",
@@ -250,7 +263,7 @@
      ],
      "fuenf": [
       "DIAMOND III",
-      53,
+      18,
       null
      ],
      "id": "waynels#lol"
