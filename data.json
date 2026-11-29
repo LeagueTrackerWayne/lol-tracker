@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 16:45",
+ "updated": "2026-11-29 16:50",
  "personen": [
   {
    "name": "Wayne",
@@ -81,18 +81,6 @@
        "cs": 22,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1795362373494,
-       "dur": 1609,
-       "q": "Flex",
-       "champ": "Mel",
-       "k": 6,
-       "d": 10,
-       "a": 1,
-       "win": false,
-       "cs": 58,
-       "pos": "UTILITY"
       }
      ],
      "id": "yaui#lol"
