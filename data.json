@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 17:30",
+ "updated": "2026-11-29 18:15",
  "personen": [
   {
    "name": "Wayne",
@@ -118,6 +118,19 @@
       "2026-12-27"
      ],
      "spiele": [
+      {
+       "t": 1795972442372,
+       "dur": 1916,
+       "q": "5er-Rangliste",
+       "champ": "Seraphine",
+       "k": 6,
+       "d": 5,
+       "a": 20,
+       "win": true,
+       "cs": 40,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1795969551216,
        "dur": 1921,
@@ -263,8 +276,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND IV",
-      80,
+      "DIAMOND III",
+      40,
       null
      ],
      "id": "waynels#lol"
