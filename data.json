@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-30",
- "updated": "2026-11-30 00:00",
+ "updated": "2026-11-30 00:05",
  "personen": [
   {
    "name": "Wayne",
@@ -286,7 +286,7 @@
      "n": "unkelwayne",
      "solo": [
       "EMERALD II",
-      53,
+      38,
       null
      ],
      "flex": [
@@ -295,6 +295,19 @@
       "2026-12-12"
      ],
      "spiele": [
+      {
+       "t": 1795993382682,
+       "dur": 2490,
+       "q": "Solo/Duo",
+       "champ": "Ezreal",
+       "k": 8,
+       "d": 8,
+       "a": 2,
+       "win": false,
+       "cs": 331,
+       "pos": "BOTTOM",
+       "lp": -15
+      },
       {
        "t": 1795890708829,
        "dur": 2061,
@@ -346,19 +359,6 @@
        "cs": 62,
        "pos": "UTILITY",
        "lp": -14
-      },
-      {
-       "t": 1795649311821,
-       "dur": 1971,
-       "q": "Solo/Duo",
-       "champ": "Mel",
-       "k": 16,
-       "d": 4,
-       "a": 6,
-       "win": true,
-       "cs": 260,
-       "pos": "BOTTOM",
-       "lp": 27
       }
      ],
      "id": "unkelwayne#TÜV"
