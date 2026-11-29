@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 13:30",
+ "updated": "2026-11-29 14:20",
  "personen": [
   {
    "name": "Wayne",
@@ -358,7 +358,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "GOLD I",
-      20,
+      48,
       null
      ],
      "flex": [
@@ -367,6 +367,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1795958382540,
+       "dur": 2002,
+       "q": "Solo/Duo",
+       "champ": "Ezreal",
+       "k": 11,
+       "d": 5,
+       "a": 4,
+       "win": true,
+       "cs": 267,
+       "pos": "MIDDLE",
+       "lp": 28
+      },
       {
        "t": 1795907430285,
        "dur": 2306,
@@ -457,19 +470,6 @@
        "cs": 272,
        "pos": "JUNGLE",
        "lp": 30
-      },
-      {
-       "t": 1795570855852,
-       "dur": 1450,
-       "q": "Solo/Duo",
-       "champ": "Khazix",
-       "k": 5,
-       "d": 2,
-       "a": 7,
-       "win": true,
-       "cs": 198,
-       "pos": "JUNGLE",
-       "wechsel": true
       }
      ],
      "id": "Fides Int Iterum#VULT"
