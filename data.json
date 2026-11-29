@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-29",
- "updated": "2026-11-29 12:40",
+ "updated": "2026-11-29 13:30",
  "personen": [
   {
    "name": "Wayne",
@@ -121,7 +121,7 @@
      "n": "waynels",
      "solo": [
       "EMERALD I",
-      2,
+      21,
       null
      ],
      "flex": [
@@ -130,6 +130,19 @@
       "2026-12-19"
      ],
      "spiele": [
+      {
+       "t": 1795955151794,
+       "dur": 913,
+       "q": "Solo/Duo",
+       "champ": "Nocturne",
+       "k": 4,
+       "d": 0,
+       "a": 3,
+       "win": true,
+       "cs": 137,
+       "pos": "JUNGLE",
+       "lp": 19
+      },
       {
        "t": 1795869194960,
        "dur": 1614,
@@ -207,19 +220,6 @@
        "cs": 203,
        "pos": "JUNGLE",
        "lp": 19
-      },
-      {
-       "t": 1795780787521,
-       "dur": 1679,
-       "q": "Solo/Duo",
-       "champ": "Belveth",
-       "k": 10,
-       "d": 8,
-       "a": 3,
-       "win": false,
-       "cs": 194,
-       "pos": "JUNGLE",
-       "lp": -21
       }
      ],
      "fuenf": [
