@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-30",
- "updated": "2026-11-30 19:15",
+ "updated": "2026-11-30 19:55",
  "personen": [
   {
    "name": "Wayne",
@@ -416,6 +416,18 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796064813493,
+       "dur": 1958,
+       "q": "Flex",
+       "champ": "Amumu",
+       "k": 8,
+       "d": 9,
+       "a": 14,
+       "win": true,
+       "cs": 229,
+       "pos": "JUNGLE"
+      },
       {
        "t": 1795790639981,
        "dur": 1433,
