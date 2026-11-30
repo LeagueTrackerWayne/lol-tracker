@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-30",
- "updated": "2026-11-30 20:45",
+ "updated": "2026-11-30 21:15",
  "personen": [
   {
    "name": "Wayne",
@@ -416,6 +416,18 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796069605513,
+       "dur": 1486,
+       "q": "Flex",
+       "champ": "Graves",
+       "k": 5,
+       "d": 2,
+       "a": 6,
+       "win": true,
+       "cs": 193,
+       "pos": "JUNGLE"
+      },
       {
        "t": 1796067731592,
        "dur": 1427,
