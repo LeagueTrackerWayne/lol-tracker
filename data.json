@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-11-30",
- "updated": "2026-11-30 18:25",
+ "updated": "2026-11-30 19:15",
  "personen": [
   {
    "name": "Wayne",
@@ -14,11 +14,24 @@
       "2026-12-04"
      ],
      "flex": [
-      "EMERALD I",
-      70,
-      null
+      "DIAMOND IV",
+      1,
+      "2026-12-28"
      ],
      "spiele": [
+      {
+       "t": 1796062379493,
+       "dur": 1187,
+       "q": "Flex",
+       "champ": "Olaf",
+       "k": 14,
+       "d": 2,
+       "a": 4,
+       "win": true,
+       "cs": 149,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1795802736500,
        "dur": 2450,
