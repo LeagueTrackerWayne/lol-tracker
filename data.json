@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-01",
- "updated": "2026-12-01 22:20",
+ "updated": "2026-12-01 23:05",
  "personen": [
   {
    "name": "Wayne",
@@ -107,10 +107,23 @@
      ],
      "flex": [
       "EMERALD I",
-      66,
+      85,
       null
      ],
      "spiele": [
+      {
+       "t": 1796162679122,
+       "dur": 1613,
+       "q": "Flex",
+       "champ": "Braum",
+       "k": 0,
+       "d": 3,
+       "a": 27,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": 19
+      },
       {
        "t": 1796159964323,
        "dur": 1827,
