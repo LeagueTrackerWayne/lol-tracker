@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-01",
- "updated": "2026-12-01 00:55",
+ "updated": "2026-12-01 01:10",
  "personen": [
   {
    "name": "Wayne",
@@ -492,10 +492,23 @@
      ],
      "flex": [
       "SILVER IV",
-      67,
+      57,
       null
      ],
      "spiele": [
+      {
+       "t": 1796083514349,
+       "dur": 2561,
+       "q": "Flex",
+       "champ": "Ezreal",
+       "k": 4,
+       "d": 12,
+       "a": 7,
+       "win": false,
+       "cs": 270,
+       "pos": "MIDDLE",
+       "lp": -10
+      },
       {
        "t": 1795974913620,
        "dur": 1822,
