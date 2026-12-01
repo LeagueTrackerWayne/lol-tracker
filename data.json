@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-01",
- "updated": "2026-12-01 01:10",
+ "updated": "2026-12-01 01:40",
  "personen": [
   {
    "name": "Wayne",
@@ -492,10 +492,23 @@
      ],
      "flex": [
       "SILVER IV",
-      57,
+      87,
       null
      ],
      "spiele": [
+      {
+       "t": 1796085502710,
+       "dur": 1688,
+       "q": "Flex",
+       "champ": "Jax",
+       "k": 13,
+       "d": 4,
+       "a": 3,
+       "win": true,
+       "cs": 243,
+       "pos": "MIDDLE",
+       "lp": 30
+      },
       {
        "t": 1796083514349,
        "dur": 2561,
@@ -560,19 +573,6 @@
        "cs": 188,
        "pos": "JUNGLE",
        "lp": 30
-      },
-      {
-       "t": 1795902959528,
-       "dur": 1533,
-       "q": "Flex",
-       "champ": "Ivern",
-       "k": 7,
-       "d": 1,
-       "a": 14,
-       "win": true,
-       "cs": 179,
-       "pos": "JUNGLE",
-       "wechsel": true
       },
       {
        "t": 1795877731178,
