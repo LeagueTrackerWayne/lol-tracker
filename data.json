@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-01",
- "updated": "2026-12-01 21:05",
+ "updated": "2026-12-01 21:40",
  "personen": [
   {
    "name": "Wayne",
@@ -107,10 +107,23 @@
      ],
      "flex": [
       "EMERALD I",
-      68,
+      87,
       null
      ],
      "spiele": [
+      {
+       "t": 1796157490223,
+       "dur": 1864,
+       "q": "Flex",
+       "champ": "Morgana",
+       "k": 0,
+       "d": 6,
+       "a": 27,
+       "win": true,
+       "cs": 36,
+       "pos": "UTILITY",
+       "lp": 19
+      },
       {
        "t": 1796155307754,
        "dur": 1984,
