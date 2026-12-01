@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-01",
- "updated": "2026-12-01 19:20",
+ "updated": "2026-12-01 20:00",
  "personen": [
   {
    "name": "Wayne",
@@ -106,11 +106,24 @@
       "2026-12-15"
      ],
      "flex": [
-      "DIAMOND IV",
-      0,
-      "2026-12-05"
+      "EMERALD I",
+      50,
+      null
      ],
      "spiele": [
+      {
+       "t": 1796151477533,
+       "dur": 1953,
+       "q": "Flex",
+       "champ": "Milio",
+       "k": 0,
+       "d": 3,
+       "a": 19,
+       "win": false,
+       "cs": 39,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1796051429607,
        "dur": 1749,
