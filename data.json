@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-02",
- "updated": "2026-12-02 03:57",
+ "updated": "2026-12-02 04:00",
  "personen": [
   {
    "name": "Wayne",
@@ -547,6 +547,139 @@
      ],
      "spiele": [],
      "id": "unkelwayne#lol"
+    },
+    {
+     "n": "Fides Int Iterum",
+     "solo": [
+      "GOLD I",
+      48,
+      null
+     ],
+     "flex": [
+      "SILVER III",
+      7,
+      null
+     ],
+     "spiele": [
+      {
+       "t": 1796175275515,
+       "dur": 1889,
+       "q": "Flex",
+       "champ": "Blitzcrank",
+       "k": 3,
+       "d": 7,
+       "a": 15,
+       "win": false,
+       "cs": 39,
+       "pos": "UTILITY",
+       "lp": -10
+      },
+      {
+       "t": 1796171759758,
+       "dur": 1690,
+       "q": "Flex",
+       "champ": "Lulu",
+       "k": 4,
+       "d": 1,
+       "a": 27,
+       "win": true,
+       "cs": 26,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
+       "t": 1796085502710,
+       "dur": 1688,
+       "q": "Flex",
+       "champ": "Jax",
+       "k": 13,
+       "d": 4,
+       "a": 3,
+       "win": true,
+       "cs": 243,
+       "pos": "MIDDLE",
+       "lp": 30
+      },
+      {
+       "t": 1796083514349,
+       "dur": 2561,
+       "q": "Flex",
+       "champ": "Ezreal",
+       "k": 4,
+       "d": 12,
+       "a": 7,
+       "win": false,
+       "cs": 270,
+       "pos": "MIDDLE",
+       "lp": -10
+      },
+      {
+       "t": 1795974913620,
+       "dur": 1822,
+       "q": "Flex",
+       "champ": "Diana",
+       "k": 4,
+       "d": 4,
+       "a": 8,
+       "win": true,
+       "cs": 204,
+       "pos": "JUNGLE",
+       "lp": 30
+      },
+      {
+       "t": 1795958382540,
+       "dur": 2002,
+       "q": "Solo/Duo",
+       "champ": "Ezreal",
+       "k": 11,
+       "d": 5,
+       "a": 4,
+       "win": true,
+       "cs": 267,
+       "pos": "MIDDLE",
+       "lp": 28
+      },
+      {
+       "t": 1795877731178,
+       "dur": 3129,
+       "q": "Solo/Duo",
+       "champ": "Vladimir",
+       "k": 8,
+       "d": 15,
+       "a": 14,
+       "win": false,
+       "cs": 317,
+       "pos": "BOTTOM",
+       "lp": -12
+      },
+      {
+       "t": 1795874201324,
+       "dur": 1908,
+       "q": "Solo/Duo",
+       "champ": "AurelionSol",
+       "k": 6,
+       "d": 12,
+       "a": 9,
+       "win": false,
+       "cs": 204,
+       "pos": "BOTTOM",
+       "lp": -11
+      },
+      {
+       "t": 1795610007836,
+       "dur": 1886,
+       "q": "Solo/Duo",
+       "champ": "Kayle",
+       "k": 2,
+       "d": 12,
+       "a": 5,
+       "win": false,
+       "cs": 220,
+       "pos": "MIDDLE",
+       "lp": -11
+      }
+     ],
+     "id": "Fides Int Iterum#VULT"
     }
    ]
   }
