@@ -1,7 +1,7 @@
 {
  "version": 3,
- "asOf": "2026-12-02",
- "updated": "2026-12-02 23:45",
+ "asOf": "2026-12-03",
+ "updated": "2026-12-03 00:00",
  "personen": [
   {
    "name": "Wayne",
@@ -608,11 +608,24 @@
       null
      ],
      "flex": [
-      "SILVER III",
-      7,
+      "SILVER IV",
+      97,
       null
      ],
      "spiele": [
+      {
+       "t": 1796252367145,
+       "dur": 1989,
+       "q": "Flex",
+       "champ": "Vayne",
+       "k": 4,
+       "d": 13,
+       "a": 4,
+       "win": false,
+       "cs": 166,
+       "pos": "MIDDLE",
+       "wechsel": true
+      },
       {
        "t": 1796175275515,
        "dur": 1889,
@@ -664,19 +677,6 @@
        "cs": 270,
        "pos": "MIDDLE",
        "lp": -10
-      },
-      {
-       "t": 1795974913620,
-       "dur": 1822,
-       "q": "Flex",
-       "champ": "Diana",
-       "k": 4,
-       "d": 4,
-       "a": 8,
-       "win": true,
-       "cs": 204,
-       "pos": "JUNGLE",
-       "lp": 30
       },
       {
        "t": 1795958382540,
