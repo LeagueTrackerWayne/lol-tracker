@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-02",
- "updated": "2026-12-02 12:41",
+ "updated": "2026-12-02 13:35",
  "personen": [
   {
    "name": "Wayne",
@@ -663,19 +663,6 @@
        "win": false,
        "cs": 204,
        "pos": "BOTTOM",
-       "lp": -11
-      },
-      {
-       "t": 1795610007836,
-       "dur": 1886,
-       "q": "Solo/Duo",
-       "champ": "Kayle",
-       "k": 2,
-       "d": 12,
-       "a": 5,
-       "win": false,
-       "cs": 220,
-       "pos": "MIDDLE",
        "lp": -11
       }
      ],
