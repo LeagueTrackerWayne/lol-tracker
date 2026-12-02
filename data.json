@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-02",
- "updated": "2026-12-02 00:55",
+ "updated": "2026-12-02 01:40",
  "personen": [
   {
    "name": "Wayne",
@@ -556,11 +556,24 @@
       null
      ],
      "flex": [
-      "SILVER IV",
-      87,
+      "SILVER III",
+      17,
       null
      ],
      "spiele": [
+      {
+       "t": 1796171759758,
+       "dur": 1690,
+       "q": "Flex",
+       "champ": "Lulu",
+       "k": 4,
+       "d": 1,
+       "a": 27,
+       "win": true,
+       "cs": 26,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1796085502710,
        "dur": 1688,
@@ -625,19 +638,6 @@
        "cs": 265,
        "pos": "JUNGLE",
        "lp": -10
-      },
-      {
-       "t": 1795904830458,
-       "dur": 1390,
-       "q": "Flex",
-       "champ": "Sion",
-       "k": 4,
-       "d": 3,
-       "a": 14,
-       "win": true,
-       "cs": 188,
-       "pos": "JUNGLE",
-       "lp": 30
       },
       {
        "t": 1795877731178,
