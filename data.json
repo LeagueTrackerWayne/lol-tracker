@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-02",
- "updated": "2026-12-02 02:35",
+ "updated": "2026-12-02 03:30",
  "personen": [
   {
    "name": "Wayne",
@@ -677,19 +677,6 @@
        "cs": 220,
        "pos": "MIDDLE",
        "lp": -11
-      },
-      {
-       "t": 1795573678797,
-       "dur": 2526,
-       "q": "Solo/Duo",
-       "champ": "Heimerdinger",
-       "k": 6,
-       "d": 4,
-       "a": 16,
-       "win": true,
-       "cs": 272,
-       "pos": "JUNGLE",
-       "lp": 30
       }
      ],
      "id": "Fides Int Iterum#VULT"
