@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 17:15",
+ "updated": "2026-12-03 17:20",
  "personen": [
   {
    "name": "Wayne",
@@ -516,10 +516,23 @@
      ],
      "flex": [
       "EMERALD II",
-      37,
+      67,
       null
      ],
      "spiele": [
+      {
+       "t": 1796314684796,
+       "dur": 1326,
+       "q": "Flex",
+       "champ": "Janna",
+       "k": 3,
+       "d": 2,
+       "a": 19,
+       "win": true,
+       "cs": 25,
+       "pos": "UTILITY",
+       "lp": 30
+      },
       {
        "t": 1796310914625,
        "dur": 2105,
@@ -566,18 +579,6 @@
        "a": 2,
        "win": true,
        "cs": 180,
-       "pos": "JUNGLE"
-      },
-      {
-       "t": 1796064813493,
-       "dur": 1958,
-       "q": "Flex",
-       "champ": "Amumu",
-       "k": 8,
-       "d": 9,
-       "a": 14,
-       "win": true,
-       "cs": 229,
        "pos": "JUNGLE"
       },
       {
