@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 15:15",
+ "updated": "2026-12-03 15:35",
  "personen": [
   {
    "name": "Wayne",
@@ -520,6 +520,18 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796308342348,
+       "dur": 1563,
+       "q": "Flex",
+       "champ": "Morgana",
+       "k": 2,
+       "d": 3,
+       "a": 22,
+       "win": true,
+       "cs": 30,
+       "pos": "UTILITY"
+      },
       {
        "t": 1796069605513,
        "dur": 1486,
