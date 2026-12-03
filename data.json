@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 23:10",
+ "updated": "2026-12-03 23:15",
  "personen": [
   {
    "name": "Wayne",
@@ -9,9 +9,9 @@
     {
      "n": "yaui",
      "solo": [
-      "DIAMOND III",
-      2,
-      "2026-12-04"
+      "DIAMOND IV",
+      79,
+      "2026-12-11"
      ],
      "flex": [
       "DIAMOND IV",
@@ -19,6 +19,19 @@
       "2026-12-28"
      ],
      "spiele": [
+      {
+       "t": 1796335984743,
+       "dur": 2145,
+       "q": "Solo/Duo",
+       "champ": "Janna",
+       "k": 1,
+       "d": 5,
+       "a": 17,
+       "win": false,
+       "cs": 45,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1796062379493,
        "dur": 1187,
