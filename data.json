@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 23:15",
+ "updated": "2026-12-03 23:45",
  "personen": [
   {
    "name": "Wayne",
@@ -70,18 +70,6 @@
        "cs": 162,
        "pos": "JUNGLE",
        "lp": 30
-      },
-      {
-       "t": 1795733035141,
-       "dur": 1706,
-       "q": "Flex",
-       "champ": "JarvanIV",
-       "k": 6,
-       "d": 3,
-       "a": 21,
-       "win": true,
-       "cs": 172,
-       "pos": "JUNGLE"
       }
      ],
      "id": "yaui#lol"
