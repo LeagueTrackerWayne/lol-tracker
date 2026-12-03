@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 02:20",
+ "updated": "2026-12-03 02:45",
  "personen": [
   {
    "name": "Wayne",
@@ -604,7 +604,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "GOLD I",
-      48,
+      76,
       null
      ],
      "flex": [
@@ -613,6 +613,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796262103028,
+       "dur": 2250,
+       "q": "Solo/Duo",
+       "champ": "Brand",
+       "k": 11,
+       "d": 10,
+       "a": 16,
+       "win": true,
+       "cs": 319,
+       "pos": "JUNGLE",
+       "lp": 28
+      },
       {
        "t": 1796254058444,
        "dur": 1396,
