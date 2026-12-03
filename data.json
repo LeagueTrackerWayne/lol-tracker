@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 20:10",
+ "updated": "2026-12-03 20:40",
  "personen": [
   {
    "name": "Wayne",
@@ -515,11 +515,24 @@
       null
      ],
      "flex": [
-      "EMERALD II",
-      87,
+      "EMERALD I",
+      17,
       null
      ],
      "spiele": [
+      {
+       "t": 1796326531949,
+       "dur": 1404,
+       "q": "Flex",
+       "champ": "Poppy",
+       "k": 1,
+       "d": 2,
+       "a": 11,
+       "win": true,
+       "cs": 38,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1796324792445,
        "dur": 1683,
@@ -569,18 +582,6 @@
        "a": 25,
        "win": true,
        "cs": 22,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1796308342348,
-       "dur": 1563,
-       "q": "Flex",
-       "champ": "Morgana",
-       "k": 2,
-       "d": 3,
-       "a": 22,
-       "win": true,
-       "cs": 30,
        "pos": "UTILITY"
       },
       {
