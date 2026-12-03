@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-03",
- "updated": "2026-12-03 18:15",
+ "updated": "2026-12-03 19:05",
  "personen": [
   {
    "name": "Wayne",
@@ -516,10 +516,23 @@
      ],
      "flex": [
       "EMERALD II",
-      67,
+      97,
       null
      ],
      "spiele": [
+      {
+       "t": 1796321110237,
+       "dur": 1690,
+       "q": "Flex",
+       "champ": "Karma",
+       "k": 0,
+       "d": 6,
+       "a": 18,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": 30
+      },
       {
        "t": 1796314684796,
        "dur": 1326,
@@ -567,18 +580,6 @@
        "a": 6,
        "win": true,
        "cs": 193,
-       "pos": "JUNGLE"
-      },
-      {
-       "t": 1796067731592,
-       "dur": 1427,
-       "q": "Flex",
-       "champ": "Olaf",
-       "k": 5,
-       "d": 4,
-       "a": 2,
-       "win": true,
-       "cs": 180,
        "pos": "JUNGLE"
       },
       {
