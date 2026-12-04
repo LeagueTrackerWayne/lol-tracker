@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-04",
- "updated": "2026-12-04 15:10",
+ "updated": "2026-12-04 15:45",
  "personen": [
   {
    "name": "Wayne",
@@ -560,19 +560,6 @@
        "cs": 25,
        "pos": "UTILITY",
        "lp": 30
-      },
-      {
-       "t": 1795790639981,
-       "dur": 1433,
-       "q": "Solo/Duo",
-       "champ": "Nocturne",
-       "k": 15,
-       "d": 3,
-       "a": 6,
-       "win": true,
-       "cs": 183,
-       "pos": "JUNGLE",
-       "lp": 19
       }
      ],
      "id": "galastadt#euw"
