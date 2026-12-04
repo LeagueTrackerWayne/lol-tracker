@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-04",
- "updated": "2026-12-04 18:30",
+ "updated": "2026-12-04 19:10",
  "personen": [
   {
    "name": "Wayne",
@@ -44,19 +44,6 @@
        "cs": 149,
        "pos": "JUNGLE",
        "wechsel": true
-      },
-      {
-       "t": 1795802736500,
-       "dur": 2450,
-       "q": "Flex",
-       "champ": "Lillia",
-       "k": 7,
-       "d": 10,
-       "a": 16,
-       "win": true,
-       "cs": 274,
-       "pos": "JUNGLE",
-       "lp": 30
       }
      ],
      "id": "yaui#lol"
