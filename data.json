@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-04",
- "updated": "2026-12-04 19:35",
+ "updated": "2026-12-04 19:40",
  "personen": [
   {
    "name": "Wayne",
@@ -183,7 +183,8 @@
        "a": 6,
        "win": true,
        "cs": 181,
-       "pos": "JUNGLE"
+       "pos": "JUNGLE",
+       "wechsel": true
       },
       {
        "t": 1796242602016,
@@ -356,8 +357,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND III",
-      40,
+      "DIAMOND II",
+      2,
       null
      ],
      "id": "waynels#lol"
