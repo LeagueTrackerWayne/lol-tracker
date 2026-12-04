@@ -377,6 +377,113 @@
      "id": "waynels#lol"
     },
     {
+     "n": "unkelwayne",
+     "solo": [
+      "EMERALD II",
+      73,
+      null
+     ],
+     "flex": [
+      "DIAMOND III",
+      55,
+      "2026-12-26"
+     ],
+     "spiele": [
+      {
+       "t": 1796248096917,
+       "dur": 1404,
+       "q": "Flex",
+       "champ": "Janna",
+       "k": 0,
+       "d": 1,
+       "a": 15,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": 30
+      },
+      {
+       "t": 1796246224794,
+       "dur": 1611,
+       "q": "Flex",
+       "champ": "Leona",
+       "k": 1,
+       "d": 3,
+       "a": 18,
+       "win": true,
+       "cs": 21,
+       "pos": "UTILITY",
+       "lp": 25
+      },
+      {
+       "t": 1796237058449,
+       "dur": 1933,
+       "q": "Solo/Duo",
+       "champ": "Mel",
+       "k": 13,
+       "d": 3,
+       "a": 10,
+       "win": true,
+       "cs": 98,
+       "pos": "UTILITY",
+       "lp": 25
+      },
+      {
+       "t": 1796234769788,
+       "dur": 1794,
+       "q": "Solo/Duo",
+       "champ": "Mel",
+       "k": 15,
+       "d": 6,
+       "a": 7,
+       "win": false,
+       "cs": 63,
+       "pos": "UTILITY",
+       "lp": -15
+      },
+      {
+       "t": 1795996036427,
+       "dur": 2009,
+       "q": "Solo/Duo",
+       "champ": "Mel",
+       "k": 13,
+       "d": 9,
+       "a": 12,
+       "win": true,
+       "cs": 82,
+       "pos": "UTILITY",
+       "lp": 25
+      },
+      {
+       "t": 1795993382682,
+       "dur": 2490,
+       "q": "Solo/Duo",
+       "champ": "Ezreal",
+       "k": 8,
+       "d": 8,
+       "a": 2,
+       "win": false,
+       "cs": 331,
+       "pos": "BOTTOM",
+       "lp": -15
+      },
+      {
+       "t": 1795890708829,
+       "dur": 2061,
+       "q": "Solo/Duo",
+       "champ": "Mel",
+       "k": 4,
+       "d": 6,
+       "a": 6,
+       "win": true,
+       "cs": 100,
+       "pos": "UTILITY",
+       "lp": 26
+      }
+     ],
+     "id": "unkelwayne#TÜV"
+    },
+    {
      "n": "galastadt",
      "solo": [
       "EMERALD I",
