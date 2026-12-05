@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-05",
- "updated": "2026-12-05 15:25",
+ "updated": "2026-12-05 16:00",
  "personen": [
   {
    "name": "Wayne",
@@ -695,19 +695,6 @@
        "cs": 267,
        "pos": "MIDDLE",
        "lp": 28
-      },
-      {
-       "t": 1795877731178,
-       "dur": 3129,
-       "q": "Solo/Duo",
-       "champ": "Vladimir",
-       "k": 8,
-       "d": 15,
-       "a": 14,
-       "win": false,
-       "cs": 317,
-       "pos": "BOTTOM",
-       "lp": -12
       }
      ],
      "id": "Fides Int Iterum#VULT"
