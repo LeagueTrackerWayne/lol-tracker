@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-05",
- "updated": "2026-12-05 00:55",
+ "updated": "2026-12-05 01:25",
  "personen": [
   {
    "name": "Wayne",
@@ -583,7 +583,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "GOLD I",
-      76,
+      64,
       null
      ],
      "flex": [
@@ -592,6 +592,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796430257136,
+       "dur": 2083,
+       "q": "Solo/Duo",
+       "champ": "Renata",
+       "k": 6,
+       "d": 6,
+       "a": 26,
+       "win": false,
+       "cs": 28,
+       "pos": "UTILITY",
+       "lp": -12
+      },
       {
        "t": 1796262103028,
        "dur": 2250,
