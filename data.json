@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-05",
- "updated": "2026-12-05 01:25",
+ "updated": "2026-12-05 02:10",
  "personen": [
   {
    "name": "Wayne",
@@ -583,7 +583,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "GOLD I",
-      64,
+      51,
       null
      ],
      "flex": [
@@ -592,6 +592,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796432753525,
+       "dur": 2040,
+       "q": "Solo/Duo",
+       "champ": "Pyke",
+       "k": 12,
+       "d": 11,
+       "a": 10,
+       "win": false,
+       "cs": 46,
+       "pos": "UTILITY",
+       "lp": -13
+      },
       {
        "t": 1796430257136,
        "dur": 2083,
@@ -708,19 +721,6 @@
        "cs": 317,
        "pos": "BOTTOM",
        "lp": -12
-      },
-      {
-       "t": 1795874201324,
-       "dur": 1908,
-       "q": "Solo/Duo",
-       "champ": "AurelionSol",
-       "k": 6,
-       "d": 12,
-       "a": 9,
-       "win": false,
-       "cs": 204,
-       "pos": "BOTTOM",
-       "lp": -11
       }
      ],
      "id": "Fides Int Iterum#VULT"
