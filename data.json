@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-06",
- "updated": "2026-12-06 13:29",
+ "updated": "2026-12-06 14:24",
  "personen": [
   {
    "name": "Wayne",
@@ -656,19 +656,6 @@
        "cs": 243,
        "pos": "MIDDLE",
        "lp": 30
-      },
-      {
-       "t": 1795958382540,
-       "dur": 2002,
-       "q": "Solo/Duo",
-       "champ": "Ezreal",
-       "k": 11,
-       "d": 5,
-       "a": 4,
-       "win": true,
-       "cs": 267,
-       "pos": "MIDDLE",
-       "lp": 28
       }
      ],
      "id": "Fides Int Iterum#VULT"
