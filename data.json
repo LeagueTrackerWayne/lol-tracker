@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-06",
- "updated": "2026-12-06 20:29",
+ "updated": "2026-12-06 20:39",
  "personen": [
   {
    "name": "Wayne",
@@ -505,7 +505,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "GOLD I",
-      51,
+      78,
       null
      ],
      "flex": [
@@ -514,6 +514,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796585929579,
+       "dur": 2066,
+       "q": "Solo/Duo",
+       "champ": "Leona",
+       "k": 5,
+       "d": 8,
+       "a": 16,
+       "win": true,
+       "cs": 35,
+       "pos": "UTILITY",
+       "lp": 27
+      },
       {
        "t": 1796432753525,
        "dur": 2040,
