@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 00:04",
+ "updated": "2026-12-07 00:14",
  "personen": [
   {
    "name": "Wayne",
@@ -511,7 +511,8 @@
        "a": 20,
        "win": false,
        "cs": 98,
-       "pos": "UTILITY"
+       "pos": "UTILITY",
+       "lp": 0
       },
       {
        "t": 1796595242562,
