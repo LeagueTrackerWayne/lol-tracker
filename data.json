@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 00:14",
+ "updated": "2026-12-07 00:29",
  "personen": [
   {
    "name": "Wayne",
@@ -492,7 +492,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      3,
+      0,
       null
      ],
      "flex": [
@@ -501,6 +501,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796599609703,
+       "dur": 1681,
+       "q": "Solo/Duo",
+       "champ": "Mel",
+       "k": 7,
+       "d": 8,
+       "a": 8,
+       "win": false,
+       "cs": 46,
+       "pos": "UTILITY",
+       "lp": -3
+      },
       {
        "t": 1796597428820,
        "dur": 1789,
@@ -552,19 +565,6 @@
        "cs": 95,
        "pos": "UTILITY",
        "lp": -14
-      },
-      {
-       "t": 1796588531694,
-       "dur": 2187,
-       "q": "Solo/Duo",
-       "champ": "Renata",
-       "k": 1,
-       "d": 8,
-       "a": 15,
-       "win": false,
-       "cs": 32,
-       "pos": "UTILITY",
-       "lp": -13
       },
       {
        "t": 1796254058444,
