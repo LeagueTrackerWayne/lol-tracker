@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-06",
- "updated": "2026-12-06 22:09",
+ "updated": "2026-12-06 22:44",
  "personen": [
   {
    "name": "Wayne",
@@ -505,7 +505,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "GOLD I",
-      51,
+      77,
       null
      ],
      "flex": [
@@ -514,6 +514,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796593361033,
+       "dur": 1582,
+       "q": "Solo/Duo",
+       "champ": "Soraka",
+       "k": 3,
+       "d": 2,
+       "a": 22,
+       "win": true,
+       "cs": 20,
+       "pos": "UTILITY",
+       "lp": 26
+      },
       {
        "t": 1796591315043,
        "dur": 2332,
@@ -565,19 +578,6 @@
        "cs": 46,
        "pos": "UTILITY",
        "lp": -13
-      },
-      {
-       "t": 1796430257136,
-       "dur": 2083,
-       "q": "Solo/Duo",
-       "champ": "Renata",
-       "k": 6,
-       "d": 6,
-       "a": 26,
-       "win": false,
-       "cs": 28,
-       "pos": "UTILITY",
-       "lp": -12
       },
       {
        "t": 1796254058444,
