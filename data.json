@@ -1,11 +1,316 @@
 {
  "version": 3,
  "asOf": "2026-12-06",
- "updated": "2026-12-06 19:32",
+ "updated": "2026-12-06 19:34",
  "personen": [
   {
    "name": "Wayne",
    "accounts": [
+    {
+     "n": "yaui",
+     "solo": [
+      "DIAMOND IV",
+      79,
+      "2026-12-11"
+     ],
+     "flex": [
+      "DIAMOND IV",
+      1,
+      "2026-12-28"
+     ],
+     "spiele": [
+      {
+       "t": 1796335984743,
+       "dur": 2145,
+       "q": "Solo/Duo",
+       "champ": "Janna",
+       "k": 1,
+       "d": 5,
+       "a": 17,
+       "win": false,
+       "cs": 45,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
+       "t": 1796062379493,
+       "dur": 1187,
+       "q": "Flex",
+       "champ": "Olaf",
+       "k": 14,
+       "d": 2,
+       "a": 4,
+       "win": true,
+       "cs": 149,
+       "pos": "JUNGLE",
+       "wechsel": true
+      }
+     ],
+     "id": "yaui#lol"
+    },
+    {
+     "n": "bodohenn",
+     "solo": [
+      "DIAMOND IV",
+      65,
+      "2026-12-15"
+     ],
+     "flex": [
+      "DIAMOND IV",
+      4,
+      "2026-12-29"
+     ],
+     "spiele": [
+      {
+       "t": 1796164408386,
+       "dur": 1392,
+       "q": "Flex",
+       "champ": "Nautilus",
+       "k": 5,
+       "d": 6,
+       "a": 14,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
+       "t": 1796162679122,
+       "dur": 1613,
+       "q": "Flex",
+       "champ": "Braum",
+       "k": 0,
+       "d": 3,
+       "a": 27,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": 19
+      },
+      {
+       "t": 1796159964323,
+       "dur": 1827,
+       "q": "Flex",
+       "champ": "Nami",
+       "k": 3,
+       "d": 5,
+       "a": 7,
+       "win": false,
+       "cs": 22,
+       "pos": "UTILITY",
+       "lp": -21
+      },
+      {
+       "t": 1796157490223,
+       "dur": 1864,
+       "q": "Flex",
+       "champ": "Morgana",
+       "k": 0,
+       "d": 6,
+       "a": 27,
+       "win": true,
+       "cs": 36,
+       "pos": "UTILITY",
+       "lp": 19
+      },
+      {
+       "t": 1796155307754,
+       "dur": 1984,
+       "q": "Flex",
+       "champ": "Morgana",
+       "k": 1,
+       "d": 3,
+       "a": 19,
+       "win": true,
+       "cs": 38,
+       "pos": "UTILITY",
+       "lp": 18
+      },
+      {
+       "t": 1796051429607,
+       "dur": 1749,
+       "q": "Solo/Duo",
+       "champ": "Mel",
+       "k": 0,
+       "d": 5,
+       "a": 6,
+       "win": false,
+       "cs": 108,
+       "pos": "UTILITY",
+       "lp": -22
+      },
+      {
+       "t": 1796049192764,
+       "dur": 1912,
+       "q": "Solo/Duo",
+       "champ": "Karma",
+       "k": 0,
+       "d": 9,
+       "a": 25,
+       "win": false,
+       "cs": 47,
+       "pos": "UTILITY",
+       "wechsel": true
+      }
+     ],
+     "fuenf": [
+      "DIAMOND IV",
+      0,
+      null
+     ],
+     "id": "bodohenn#euw"
+    },
+    {
+     "n": "waynels",
+     "solo": [
+      "EMERALD I",
+      80,
+      null
+     ],
+     "flex": [
+      "DIAMOND II",
+      34,
+      "2027-01-01"
+     ],
+     "spiele": [
+      {
+       "t": 1796420634187,
+       "dur": 1415,
+       "q": "Flex",
+       "champ": "Maokai",
+       "k": 3,
+       "d": 1,
+       "a": 8,
+       "win": true,
+       "cs": 166,
+       "pos": "JUNGLE",
+       "lp": 21
+      },
+      {
+       "t": 1796418184242,
+       "dur": 2279,
+       "q": "5er-Rangliste",
+       "champ": "JarvanIV",
+       "k": 6,
+       "d": 8,
+       "a": 18,
+       "win": false,
+       "cs": 192,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
+      {
+       "t": 1796415356055,
+       "dur": 1119,
+       "q": "5er-Rangliste",
+       "champ": "Vi",
+       "k": 4,
+       "d": 4,
+       "a": 3,
+       "win": true,
+       "cs": 142,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
+      {
+       "t": 1796411178833,
+       "dur": 1203,
+       "q": "5er-Rangliste",
+       "champ": "Belveth",
+       "k": 1,
+       "d": 4,
+       "a": 3,
+       "win": false,
+       "cs": 121,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
+      {
+       "t": 1796409305320,
+       "dur": 1484,
+       "q": "5er-Rangliste",
+       "champ": "Vi",
+       "k": 8,
+       "d": 3,
+       "a": 6,
+       "win": true,
+       "cs": 181,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
+      {
+       "t": 1796242602016,
+       "dur": 1520,
+       "q": "Flex",
+       "champ": "Shen",
+       "k": 0,
+       "d": 3,
+       "a": 7,
+       "win": false,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": -19
+      },
+      {
+       "t": 1796240766753,
+       "dur": 1388,
+       "q": "Flex",
+       "champ": "Lulu",
+       "k": 1,
+       "d": 4,
+       "a": 7,
+       "win": false,
+       "cs": 24,
+       "pos": "UTILITY",
+       "lp": -18
+      },
+      {
+       "t": 1796075672676,
+       "dur": 1783,
+       "q": "Solo/Duo",
+       "champ": "Kayn",
+       "k": 14,
+       "d": 5,
+       "a": 14,
+       "win": true,
+       "cs": 216,
+       "pos": "JUNGLE",
+       "lp": 20
+      },
+      {
+       "t": 1796055964991,
+       "dur": 1510,
+       "q": "Solo/Duo",
+       "champ": "Nocturne",
+       "k": 8,
+       "d": 4,
+       "a": 5,
+       "win": true,
+       "cs": 211,
+       "pos": "JUNGLE",
+       "lp": 20
+      },
+      {
+       "t": 1796054137312,
+       "dur": 1763,
+       "q": "Solo/Duo",
+       "champ": "Malphite",
+       "k": 3,
+       "d": 8,
+       "a": 12,
+       "win": true,
+       "cs": 167,
+       "pos": "TOP",
+       "lp": 19
+      }
+     ],
+     "fuenf": [
+      "DIAMOND III",
+      86,
+      null
+     ],
+     "id": "waynels#lol"
+    },
     {
      "n": "unkelwayne",
      "solo": [
