@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 00:00",
+ "updated": "2026-12-07 00:04",
  "personen": [
   {
    "name": "Wayne",
@@ -388,19 +388,6 @@
        "cs": 82,
        "pos": "UTILITY",
        "lp": 25
-      },
-      {
-       "t": 1795993382682,
-       "dur": 2490,
-       "q": "Solo/Duo",
-       "champ": "Ezreal",
-       "k": 8,
-       "d": 8,
-       "a": 2,
-       "win": false,
-       "cs": 331,
-       "pos": "BOTTOM",
-       "lp": -15
       }
      ],
      "id": "unkelwayne#TÜV"
