@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-06",
- "updated": "2026-12-06 23:14",
+ "updated": "2026-12-06 23:54",
  "personen": [
   {
    "name": "Wayne",
@@ -515,6 +515,18 @@
      ],
      "spiele": [
       {
+       "t": 1796597428820,
+       "dur": 1789,
+       "q": "Solo/Duo",
+       "champ": "Ashe",
+       "k": 7,
+       "d": 6,
+       "a": 20,
+       "win": false,
+       "cs": 98,
+       "pos": "UTILITY"
+      },
+      {
        "t": 1796595242562,
        "dur": 1423,
        "q": "Solo/Duo",
@@ -565,19 +577,6 @@
        "cs": 32,
        "pos": "UTILITY",
        "lp": -13
-      },
-      {
-       "t": 1796585929579,
-       "dur": 2066,
-       "q": "Solo/Duo",
-       "champ": "Leona",
-       "k": 5,
-       "d": 8,
-       "a": 16,
-       "win": true,
-       "cs": 35,
-       "pos": "UTILITY",
-       "lp": 27
       },
       {
        "t": 1796254058444,
