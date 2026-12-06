@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-06",
- "updated": "2026-12-06 15:09",
+ "updated": "2026-12-06 15:49",
  "personen": [
   {
    "name": "Wayne",
@@ -315,19 +315,6 @@
        "cs": 40,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1795963707735,
-       "dur": 2091,
-       "q": "Flex",
-       "champ": "Braum",
-       "k": 0,
-       "d": 3,
-       "a": 22,
-       "win": true,
-       "cs": 38,
-       "pos": "UTILITY",
-       "lp": 22
       }
      ],
      "fuenf": [
