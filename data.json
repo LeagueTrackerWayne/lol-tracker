@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 19:15",
+ "updated": "2026-12-07 19:35",
  "personen": [
   {
    "name": "Wayne",
@@ -458,10 +458,23 @@
      ],
      "flex": [
       "SILVER III",
-      87,
+      77,
       null
      ],
      "spiele": [
+      {
+       "t": 1796668230246,
+       "dur": 1566,
+       "q": "Flex",
+       "champ": "Yasuo",
+       "k": 7,
+       "d": 14,
+       "a": 6,
+       "win": false,
+       "cs": 170,
+       "pos": "BOTTOM",
+       "lp": -10
+      },
       {
        "t": 1796665845338,
        "dur": 1670,
@@ -578,19 +591,6 @@
        "cs": 166,
        "pos": "MIDDLE",
        "wechsel": true
-      },
-      {
-       "t": 1796175275515,
-       "dur": 1889,
-       "q": "Flex",
-       "champ": "Blitzcrank",
-       "k": 3,
-       "d": 7,
-       "a": 15,
-       "win": false,
-       "cs": 39,
-       "pos": "UTILITY",
-       "lp": -10
       }
      ],
      "id": "Fides Int Iterum#VULT"
