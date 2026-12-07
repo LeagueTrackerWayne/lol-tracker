@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 20:50",
+ "updated": "2026-12-07 21:20",
  "personen": [
   {
    "name": "Wayne",
@@ -361,11 +361,24 @@
       null
      ],
      "flex": [
-      "EMERALD I",
-      77,
-      null
+      "DIAMOND IV",
+      7,
+      "2027-01-04"
      ],
      "spiele": [
+      {
+       "t": 1796674609738,
+       "dur": 1352,
+       "q": "Flex",
+       "champ": "Darius",
+       "k": 4,
+       "d": 3,
+       "a": 9,
+       "win": true,
+       "cs": 185,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1796672844087,
        "dur": 1661,
@@ -417,19 +430,6 @@
        "cs": 15,
        "pos": "UTILITY",
        "lp": -10
-      },
-      {
-       "t": 1796321110237,
-       "dur": 1690,
-       "q": "Flex",
-       "champ": "Karma",
-       "k": 0,
-       "d": 6,
-       "a": 18,
-       "win": true,
-       "cs": 29,
-       "pos": "UTILITY",
-       "lp": 30
       }
      ],
      "id": "galastadt#euw"
