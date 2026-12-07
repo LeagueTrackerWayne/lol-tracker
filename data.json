@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 12:36",
+ "updated": "2026-12-07 12:39",
  "personen": [
   {
    "name": "Wayne",
@@ -164,7 +164,7 @@
      "n": "waynels",
      "solo": [
       "EMERALD I",
-      60,
+      80,
       null
      ],
      "flex": [
@@ -183,7 +183,8 @@
        "a": 4,
        "win": true,
        "cs": 223,
-       "pos": "JUNGLE"
+       "pos": "JUNGLE",
+       "lp": 20
       },
       {
        "t": 1796640982637,
