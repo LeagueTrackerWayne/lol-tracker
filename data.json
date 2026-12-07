@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 15:35",
+ "updated": "2026-12-07 16:05",
  "personen": [
   {
    "name": "Wayne",
@@ -492,7 +492,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      24,
+      8,
       null
      ],
      "flex": [
@@ -501,6 +501,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796655705449,
+       "dur": 2170,
+       "q": "Solo/Duo",
+       "champ": "Zilean",
+       "k": 4,
+       "d": 8,
+       "a": 19,
+       "win": false,
+       "cs": 84,
+       "pos": "UTILITY",
+       "lp": -16
+      },
       {
        "t": 1796653151346,
        "dur": 1800,
@@ -552,19 +565,6 @@
        "cs": 30,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1796593361033,
-       "dur": 1582,
-       "q": "Solo/Duo",
-       "champ": "Soraka",
-       "k": 3,
-       "d": 2,
-       "a": 22,
-       "win": true,
-       "cs": 20,
-       "pos": "UTILITY",
-       "lp": 26
       },
       {
        "t": 1796254058444,
