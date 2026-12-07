@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 13:35",
+ "updated": "2026-12-07 13:46",
  "personen": [
   {
    "name": "Wayne",
@@ -163,9 +163,9 @@
     {
      "n": "waynels",
      "solo": [
-      "EMERALD I",
-      80,
-      null
+      "DIAMOND IV",
+      1,
+      "2027-01-04"
      ],
      "flex": [
       "DIAMOND II",
@@ -173,6 +173,19 @@
       "2027-01-01"
      ],
      "spiele": [
+      {
+       "t": 1796647106886,
+       "dur": 1628,
+       "q": "Solo/Duo",
+       "champ": "Nocturne",
+       "k": 9,
+       "d": 6,
+       "a": 10,
+       "win": true,
+       "cs": 167,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1796643278364,
        "dur": 1609,
@@ -315,19 +328,6 @@
        "cs": 211,
        "pos": "JUNGLE",
        "lp": 20
-      },
-      {
-       "t": 1796054137312,
-       "dur": 1763,
-       "q": "Solo/Duo",
-       "champ": "Malphite",
-       "k": 3,
-       "d": 8,
-       "a": 12,
-       "win": true,
-       "cs": 167,
-       "pos": "TOP",
-       "lp": 19
       }
      ],
      "fuenf": [
