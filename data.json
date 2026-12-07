@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 22:55",
+ "updated": "2026-12-07 23:19",
  "personen": [
   {
    "name": "Wayne",
@@ -343,9 +343,9 @@
     {
      "n": "galastadt",
      "solo": [
-      "EMERALD I",
-      90,
-      null
+      "DIAMOND IV",
+      9,
+      "2026-12-30"
      ],
      "flex": [
       "DIAMOND IV",
@@ -353,6 +353,19 @@
       "2027-01-04"
      ],
      "spiele": [
+      {
+       "t": 1796681557974,
+       "dur": 1933,
+       "q": "Solo/Duo",
+       "champ": "Leona",
+       "k": 6,
+       "d": 4,
+       "a": 27,
+       "win": true,
+       "cs": 45,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1796674609738,
        "dur": 1352,
