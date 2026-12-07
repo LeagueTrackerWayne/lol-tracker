@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 11:44",
+ "updated": "2026-12-07 11:59",
  "personen": [
   {
    "name": "Wayne",
@@ -164,7 +164,7 @@
      "n": "waynels",
      "solo": [
       "EMERALD I",
-      80,
+      60,
       null
      ],
      "flex": [
@@ -173,6 +173,19 @@
       "2027-01-01"
      ],
      "spiele": [
+      {
+       "t": 1796640982637,
+       "dur": 2515,
+       "q": "Solo/Duo",
+       "champ": "Janna",
+       "k": 2,
+       "d": 6,
+       "a": 17,
+       "win": false,
+       "cs": 34,
+       "pos": "UTILITY",
+       "lp": -20
+      },
       {
        "t": 1796420634187,
        "dur": 1415,
