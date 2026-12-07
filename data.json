@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 17:30",
+ "updated": "2026-12-07 18:15",
  "personen": [
   {
    "name": "Wayne",
@@ -471,10 +471,23 @@
      ],
      "flex": [
       "SILVER III",
-      27,
+      57,
       null
      ],
      "spiele": [
+      {
+       "t": 1796663506838,
+       "dur": 1660,
+       "q": "Flex",
+       "champ": "Kaisa",
+       "k": 14,
+       "d": 9,
+       "a": 8,
+       "win": true,
+       "cs": 204,
+       "pos": "BOTTOM",
+       "lp": 30
+      },
       {
        "t": 1796655705449,
        "dur": 2170,
@@ -591,19 +604,6 @@
        "cs": 26,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1796085502710,
-       "dur": 1688,
-       "q": "Flex",
-       "champ": "Jax",
-       "k": 13,
-       "d": 4,
-       "a": 3,
-       "win": true,
-       "cs": 243,
-       "pos": "MIDDLE",
-       "lp": 30
       }
      ],
      "id": "Fides Int Iterum#VULT"
