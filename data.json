@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 18:15",
+ "updated": "2026-12-07 18:55",
  "personen": [
   {
    "name": "Wayne",
@@ -471,10 +471,23 @@
      ],
      "flex": [
       "SILVER III",
-      57,
+      87,
       null
      ],
      "spiele": [
+      {
+       "t": 1796665845338,
+       "dur": 1670,
+       "q": "Flex",
+       "champ": "Corki",
+       "k": 20,
+       "d": 9,
+       "a": 9,
+       "win": true,
+       "cs": 234,
+       "pos": "BOTTOM",
+       "lp": 30
+      },
       {
        "t": 1796663506838,
        "dur": 1660,
@@ -591,19 +604,6 @@
        "cs": 39,
        "pos": "UTILITY",
        "lp": -10
-      },
-      {
-       "t": 1796171759758,
-       "dur": 1690,
-       "q": "Flex",
-       "champ": "Lulu",
-       "k": 4,
-       "d": 1,
-       "a": 27,
-       "win": true,
-       "cs": 26,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "Fides Int Iterum#VULT"
