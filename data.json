@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 15:20",
+ "updated": "2026-12-07 15:35",
  "personen": [
   {
    "name": "Wayne",
@@ -138,19 +138,6 @@
        "cs": 108,
        "pos": "UTILITY",
        "lp": -22
-      },
-      {
-       "t": 1796049192764,
-       "dur": 1912,
-       "q": "Solo/Duo",
-       "champ": "Karma",
-       "k": 0,
-       "d": 9,
-       "a": 25,
-       "win": false,
-       "cs": 47,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "fuenf": [
