@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-08",
- "updated": "2026-12-08 00:00",
+ "updated": "2026-12-08 00:20",
  "personen": [
   {
    "name": "Wayne",
@@ -39,8 +39,8 @@
      "n": "bodohenn",
      "solo": [
       "DIAMOND IV",
-      65,
-      "2026-12-15"
+      83,
+      "2026-12-22"
      ],
      "flex": [
       "DIAMOND IV",
@@ -48,6 +48,19 @@
       "2026-12-29"
      ],
      "spiele": [
+      {
+       "t": 1796685486352,
+       "dur": 1491,
+       "q": "Solo/Duo",
+       "champ": "Leona",
+       "k": 2,
+       "d": 7,
+       "a": 14,
+       "win": true,
+       "cs": 12,
+       "pos": "UTILITY",
+       "lp": 18
+      },
       {
        "t": 1796164408386,
        "dur": 1392,
