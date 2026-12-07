@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 22:15",
+ "updated": "2026-12-07 22:55",
  "personen": [
   {
    "name": "Wayne",
@@ -263,19 +263,6 @@
        "cs": 24,
        "pos": "UTILITY",
        "lp": -18
-      },
-      {
-       "t": 1796075672676,
-       "dur": 1783,
-       "q": "Solo/Duo",
-       "champ": "Kayn",
-       "k": 14,
-       "d": 5,
-       "a": 14,
-       "win": true,
-       "cs": 216,
-       "pos": "JUNGLE",
-       "lp": 20
       }
      ],
      "fuenf": [
