@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 18:55",
+ "updated": "2026-12-07 19:15",
  "personen": [
   {
    "name": "Wayne",
@@ -30,19 +30,6 @@
        "win": false,
        "cs": 45,
        "pos": "UTILITY",
-       "wechsel": true
-      },
-      {
-       "t": 1796062379493,
-       "dur": 1187,
-       "q": "Flex",
-       "champ": "Olaf",
-       "k": 14,
-       "d": 2,
-       "a": 4,
-       "win": true,
-       "cs": 149,
-       "pos": "JUNGLE",
        "wechsel": true
       }
      ],
