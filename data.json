@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 16:05",
+ "updated": "2026-12-07 16:15",
  "personen": [
   {
    "name": "Wayne",
@@ -125,19 +125,6 @@
        "cs": 38,
        "pos": "UTILITY",
        "lp": 18
-      },
-      {
-       "t": 1796051429607,
-       "dur": 1749,
-       "q": "Solo/Duo",
-       "champ": "Mel",
-       "k": 0,
-       "d": 5,
-       "a": 6,
-       "win": false,
-       "cs": 108,
-       "pos": "UTILITY",
-       "lp": -22
       }
      ],
      "fuenf": [
