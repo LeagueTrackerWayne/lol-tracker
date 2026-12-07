@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-07",
- "updated": "2026-12-07 14:45",
+ "updated": "2026-12-07 15:20",
  "personen": [
   {
    "name": "Wayne",
@@ -505,7 +505,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      0,
+      24,
       null
      ],
      "flex": [
@@ -514,6 +514,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1796653151346,
+       "dur": 1800,
+       "q": "Solo/Duo",
+       "champ": "MissFortune",
+       "k": 0,
+       "d": 6,
+       "a": 14,
+       "win": true,
+       "cs": 79,
+       "pos": "UTILITY",
+       "lp": 24
+      },
       {
        "t": 1796599609703,
        "dur": 1681,
@@ -565,19 +578,6 @@
        "cs": 20,
        "pos": "UTILITY",
        "lp": 26
-      },
-      {
-       "t": 1796591315043,
-       "dur": 2332,
-       "q": "Solo/Duo",
-       "champ": "Pyke",
-       "k": 19,
-       "d": 13,
-       "a": 7,
-       "win": false,
-       "cs": 95,
-       "pos": "UTILITY",
-       "lp": -14
       },
       {
        "t": 1796254058444,
