@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-08",
- "updated": "2026-12-08 21:40",
+ "updated": "2026-12-08 22:20",
  "personen": [
   {
    "name": "Wayne",
@@ -86,19 +86,6 @@
        "cs": 29,
        "pos": "UTILITY",
        "lp": 19
-      },
-      {
-       "t": 1796159964323,
-       "dur": 1827,
-       "q": "Flex",
-       "champ": "Nami",
-       "k": 3,
-       "d": 5,
-       "a": 7,
-       "win": false,
-       "cs": 22,
-       "pos": "UTILITY",
-       "lp": -21
       }
      ],
      "fuenf": [
