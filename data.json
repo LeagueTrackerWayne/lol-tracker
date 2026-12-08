@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-08",
- "updated": "2026-12-08 18:10",
+ "updated": "2026-12-08 18:30",
  "personen": [
   {
    "name": "Wayne",
@@ -484,10 +484,23 @@
      ],
      "flex": [
       "SILVER III",
-      67,
+      57,
       null
      ],
      "spiele": [
+      {
+       "t": 1796750859195,
+       "dur": 380,
+       "q": "Flex",
+       "champ": "Karthus",
+       "k": 0,
+       "d": 3,
+       "a": 0,
+       "win": false,
+       "cs": 31,
+       "pos": "JUNGLE",
+       "lp": -10
+      },
       {
        "t": 1796746217606,
        "dur": 1567,
@@ -603,19 +616,6 @@
        "win": true,
        "cs": 30,
        "pos": "UTILITY",
-       "wechsel": true
-      },
-      {
-       "t": 1796254058444,
-       "dur": 1396,
-       "q": "Flex",
-       "champ": "Jax",
-       "k": 14,
-       "d": 6,
-       "a": 5,
-       "win": true,
-       "cs": 167,
-       "pos": "TOP",
        "wechsel": true
       }
      ],
