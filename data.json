@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-08",
- "updated": "2026-12-08 21:05",
+ "updated": "2026-12-08 21:40",
  "personen": [
   {
    "name": "Wayne",
@@ -99,19 +99,6 @@
        "cs": 22,
        "pos": "UTILITY",
        "lp": -21
-      },
-      {
-       "t": 1796157490223,
-       "dur": 1864,
-       "q": "Flex",
-       "champ": "Morgana",
-       "k": 0,
-       "d": 6,
-       "a": 27,
-       "win": true,
-       "cs": 36,
-       "pos": "UTILITY",
-       "lp": 19
       }
      ],
      "fuenf": [
