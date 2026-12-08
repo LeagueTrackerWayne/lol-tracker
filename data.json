@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-08",
- "updated": "2026-12-08 23:05",
+ "updated": "2026-12-08 23:35",
  "personen": [
   {
    "name": "Wayne",
@@ -60,19 +60,6 @@
        "cs": 12,
        "pos": "UTILITY",
        "lp": 18
-      },
-      {
-       "t": 1796164408386,
-       "dur": 1392,
-       "q": "Flex",
-       "champ": "Nautilus",
-       "k": 5,
-       "d": 6,
-       "a": 14,
-       "win": true,
-       "cs": 29,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "fuenf": [
