@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-08",
- "updated": "2026-12-08 17:05",
+ "updated": "2026-12-08 17:15",
  "personen": [
   {
    "name": "Wayne",
@@ -484,10 +484,23 @@
      ],
      "flex": [
       "SILVER III",
-      77,
+      67,
       null
      ],
      "spiele": [
+      {
+       "t": 1796746217606,
+       "dur": 1567,
+       "q": "Flex",
+       "champ": "Jax",
+       "k": 13,
+       "d": 11,
+       "a": 3,
+       "win": false,
+       "cs": 188,
+       "pos": "BOTTOM",
+       "lp": -10
+      },
       {
        "t": 1796668230246,
        "dur": 1566,
@@ -603,19 +616,6 @@
        "win": true,
        "cs": 167,
        "pos": "TOP",
-       "wechsel": true
-      },
-      {
-       "t": 1796252367145,
-       "dur": 1989,
-       "q": "Flex",
-       "champ": "Vayne",
-       "k": 4,
-       "d": 13,
-       "a": 4,
-       "win": false,
-       "cs": 166,
-       "pos": "MIDDLE",
        "wechsel": true
       }
      ],
