@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-09",
- "updated": "2026-12-09 20:20",
+ "updated": "2026-12-09 20:50",
  "personen": [
   {
    "name": "Wayne",
@@ -198,19 +198,6 @@
        "cs": 29,
        "pos": "UTILITY",
        "lp": -19
-      },
-      {
-       "t": 1796240766753,
-       "dur": 1388,
-       "q": "Flex",
-       "champ": "Lulu",
-       "k": 1,
-       "d": 4,
-       "a": 7,
-       "win": false,
-       "cs": 24,
-       "pos": "UTILITY",
-       "lp": -18
       }
      ],
      "fuenf": [
