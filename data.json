@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-09",
- "updated": "2026-12-09 22:20",
+ "updated": "2026-12-09 22:50",
  "personen": [
   {
    "name": "Wayne",
@@ -206,21 +206,7 @@
       55,
       "2026-12-26"
      ],
-     "spiele": [
-      {
-       "t": 1796248096917,
-       "dur": 1404,
-       "q": "Flex",
-       "champ": "Janna",
-       "k": 0,
-       "d": 1,
-       "a": 15,
-       "win": true,
-       "cs": 29,
-       "pos": "UTILITY",
-       "lp": 30
-      }
-     ],
+     "spiele": [],
      "id": "unkelwayne#TÜV"
     },
     {
