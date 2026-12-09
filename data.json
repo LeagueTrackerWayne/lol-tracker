@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-09",
- "updated": "2026-12-09 22:15",
+ "updated": "2026-12-09 22:20",
  "personen": [
   {
    "name": "Wayne",
@@ -219,19 +219,6 @@
        "cs": 29,
        "pos": "UTILITY",
        "lp": 30
-      },
-      {
-       "t": 1796246224794,
-       "dur": 1611,
-       "q": "Flex",
-       "champ": "Leona",
-       "k": 1,
-       "d": 3,
-       "a": 18,
-       "win": true,
-       "cs": 21,
-       "pos": "UTILITY",
-       "lp": 25
       }
      ],
      "id": "unkelwayne#TÜV"
