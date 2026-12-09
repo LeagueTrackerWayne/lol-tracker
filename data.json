@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-09",
- "updated": "2026-12-09 20:00",
+ "updated": "2026-12-09 20:05",
  "personen": [
   {
    "name": "Wayne",
@@ -271,7 +271,7 @@
      ],
      "flex": [
       "DIAMOND IV",
-      7,
+      0,
       "2027-01-06"
      ],
      "spiele": [
