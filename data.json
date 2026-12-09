@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-09",
- "updated": "2026-12-09 20:05",
+ "updated": "2026-12-09 20:15",
  "personen": [
   {
    "name": "Wayne",
@@ -276,6 +276,19 @@
      ],
      "spiele": [
       {
+       "t": 1796843670862,
+       "dur": 1763,
+       "q": "Flex",
+       "champ": "Mel",
+       "k": 8,
+       "d": 4,
+       "a": 7,
+       "win": true,
+       "cs": 243,
+       "pos": "BOTTOM",
+       "lp": -7
+      },
+      {
        "t": 1796841412798,
        "dur": 1616,
        "q": "Flex",
@@ -352,19 +365,6 @@
        "cs": 31,
        "pos": "UTILITY",
        "lp": 30
-      },
-      {
-       "t": 1796326531949,
-       "dur": 1404,
-       "q": "Flex",
-       "champ": "Poppy",
-       "k": 1,
-       "d": 2,
-       "a": 11,
-       "win": true,
-       "cs": 38,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "galastadt#euw"
