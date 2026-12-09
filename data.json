@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-09",
- "updated": "2026-12-09 18:50",
+ "updated": "2026-12-09 19:10",
  "personen": [
   {
    "name": "Wayne",
@@ -271,19 +271,6 @@
        "cs": 98,
        "pos": "UTILITY",
        "lp": 25
-      },
-      {
-       "t": 1796234769788,
-       "dur": 1794,
-       "q": "Solo/Duo",
-       "champ": "Mel",
-       "k": 15,
-       "d": 6,
-       "a": 7,
-       "win": false,
-       "cs": 63,
-       "pos": "UTILITY",
-       "lp": -15
       }
      ],
      "id": "unkelwayne#TÜV"
