@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-10",
- "updated": "2026-12-10 20:50",
+ "updated": "2026-12-10 21:20",
  "personen": [
   {
    "name": "Wayne",
@@ -298,19 +298,6 @@
        "win": true,
        "cs": 198,
        "pos": "JUNGLE",
-       "lp": 30
-      },
-      {
-       "t": 1796329125017,
-       "dur": 1539,
-       "q": "Flex",
-       "champ": "Karma",
-       "k": 1,
-       "d": 2,
-       "a": 15,
-       "win": true,
-       "cs": 31,
-       "pos": "UTILITY",
        "lp": 30
       }
      ],
