@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-10",
- "updated": "2026-12-10 22:40",
+ "updated": "2026-12-10 23:15",
  "personen": [
   {
    "name": "Wayne",
@@ -31,19 +31,6 @@
        "cs": 35,
        "pos": "UTILITY",
        "lp": -23
-      },
-      {
-       "t": 1796335984743,
-       "dur": 2145,
-       "q": "Solo/Duo",
-       "champ": "Janna",
-       "k": 1,
-       "d": 5,
-       "a": 17,
-       "win": false,
-       "cs": 45,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "yaui#lol"
