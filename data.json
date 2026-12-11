@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-11",
- "updated": "2026-12-11 21:05",
+ "updated": "2026-12-11 21:20",
  "personen": [
   {
    "name": "Wayne",
@@ -196,19 +196,6 @@
        "a": 18,
        "win": false,
        "cs": 192,
-       "pos": "JUNGLE",
-       "wechsel": true
-      },
-      {
-       "t": 1796415356055,
-       "dur": 1119,
-       "q": "5er-Rangliste",
-       "champ": "Vi",
-       "k": 4,
-       "d": 4,
-       "a": 3,
-       "win": true,
-       "cs": 142,
        "pos": "JUNGLE",
        "wechsel": true
       }
