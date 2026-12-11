@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-11",
- "updated": "2026-12-11 00:35",
+ "updated": "2026-12-11 01:10",
  "personen": [
   {
    "name": "Wayne",
@@ -218,10 +218,23 @@
      ],
      "flex": [
       "DIAMOND IV",
-      60,
+      90,
       "2027-01-08"
      ],
      "spiele": [
+      {
+       "t": 1796947712588,
+       "dur": 1681,
+       "q": "Flex",
+       "champ": "Mel",
+       "k": 7,
+       "d": 0,
+       "a": 5,
+       "win": true,
+       "cs": 299,
+       "pos": "BOTTOM",
+       "lp": 30
+      },
       {
        "t": 1796945699401,
        "dur": 1056,
@@ -299,19 +312,6 @@
        "cs": 185,
        "pos": "JUNGLE",
        "wechsel": true
-      },
-      {
-       "t": 1796672844087,
-       "dur": 1661,
-       "q": "Flex",
-       "champ": "Olaf",
-       "k": 4,
-       "d": 2,
-       "a": 6,
-       "win": true,
-       "cs": 198,
-       "pos": "JUNGLE",
-       "lp": 30
       }
      ],
      "id": "galastadt#euw"
