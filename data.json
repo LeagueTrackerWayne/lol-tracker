@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-11",
- "updated": "2026-12-11 22:05",
+ "updated": "2026-12-11 22:45",
  "personen": [
   {
    "name": "Wayne",
@@ -172,19 +172,6 @@
        "cs": 34,
        "pos": "UTILITY",
        "lp": -20
-      },
-      {
-       "t": 1796420634187,
-       "dur": 1415,
-       "q": "Flex",
-       "champ": "Maokai",
-       "k": 3,
-       "d": 1,
-       "a": 8,
-       "win": true,
-       "cs": 166,
-       "pos": "JUNGLE",
-       "lp": 21
       }
      ],
      "fuenf": [
