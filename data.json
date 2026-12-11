@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-11",
- "updated": "2026-12-11 16:05",
+ "updated": "2026-12-11 17:00",
  "personen": [
   {
    "name": "Wayne",
@@ -82,6 +82,19 @@
       "2027-01-01"
      ],
      "spiele": [
+      {
+       "t": 1797004797557,
+       "dur": 1619,
+       "q": "5er-Rangliste",
+       "champ": "Hwei",
+       "k": 3,
+       "d": 3,
+       "a": 9,
+       "win": true,
+       "cs": 163,
+       "pos": "MIDDLE",
+       "wechsel": true
+      },
       {
        "t": 1796647106886,
        "dur": 1628,
@@ -188,8 +201,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND III",
-      86,
+      "DIAMOND II",
+      45,
       null
      ],
      "id": "waynels#lol"
