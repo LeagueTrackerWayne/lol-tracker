@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-11",
- "updated": "2026-12-11 19:40",
+ "updated": "2026-12-11 20:10",
  "personen": [
   {
    "name": "Wayne",
@@ -209,19 +209,6 @@
        "a": 3,
        "win": true,
        "cs": 142,
-       "pos": "JUNGLE",
-       "wechsel": true
-      },
-      {
-       "t": 1796411178833,
-       "dur": 1203,
-       "q": "5er-Rangliste",
-       "champ": "Belveth",
-       "k": 1,
-       "d": 4,
-       "a": 3,
-       "win": false,
-       "cs": 121,
        "pos": "JUNGLE",
        "wechsel": true
       }
