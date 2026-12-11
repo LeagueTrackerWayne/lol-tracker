@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-11",
- "updated": "2026-12-11 21:20",
+ "updated": "2026-12-11 22:05",
  "personen": [
   {
    "name": "Wayne",
@@ -185,19 +185,6 @@
        "cs": 166,
        "pos": "JUNGLE",
        "lp": 21
-      },
-      {
-       "t": 1796418184242,
-       "dur": 2279,
-       "q": "5er-Rangliste",
-       "champ": "JarvanIV",
-       "k": 6,
-       "d": 8,
-       "a": 18,
-       "win": false,
-       "cs": 192,
-       "pos": "JUNGLE",
-       "wechsel": true
       }
      ],
      "fuenf": [
