@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-12",
- "updated": "2026-12-12 00:00",
+ "updated": "2026-12-12 00:55",
  "personen": [
   {
    "name": "Wayne",
@@ -322,7 +322,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      8,
+      32,
       null
      ],
      "flex": [
@@ -331,6 +331,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797033172497,
+       "dur": 1674,
+       "q": "Solo/Duo",
+       "champ": "Zyra",
+       "k": 13,
+       "d": 2,
+       "a": 14,
+       "win": true,
+       "cs": 283,
+       "pos": "JUNGLE",
+       "lp": 24
+      },
       {
        "t": 1796750859195,
        "dur": 380,
@@ -447,19 +460,6 @@
        "cs": 98,
        "pos": "UTILITY",
        "lp": 0
-      },
-      {
-       "t": 1796595242562,
-       "dur": 1423,
-       "q": "Solo/Duo",
-       "champ": "Ivern",
-       "k": 5,
-       "d": 2,
-       "a": 21,
-       "win": true,
-       "cs": 30,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "Fides Int Iterum#VULT"
