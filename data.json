@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 21:10",
+ "updated": "2026-12-14 21:20",
  "personen": [
   {
    "name": "Wayne",
@@ -285,19 +285,6 @@
        "win": true,
        "cs": 45,
        "pos": "UTILITY",
-       "wechsel": true
-      },
-      {
-       "t": 1796674609738,
-       "dur": 1352,
-       "q": "Flex",
-       "champ": "Darius",
-       "k": 4,
-       "d": 3,
-       "a": 9,
-       "win": true,
-       "cs": 185,
-       "pos": "JUNGLE",
        "wechsel": true
       }
      ],
