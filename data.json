@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 14:20",
+ "updated": "2026-12-14 15:00",
  "personen": [
   {
    "name": "Wayne",
@@ -327,10 +327,23 @@
      ],
      "flex": [
       "SILVER III",
-      67,
+      97,
       null
      ],
      "spiele": [
+      {
+       "t": 1797256651693,
+       "dur": 1618,
+       "q": "Flex",
+       "champ": "Sona",
+       "k": 6,
+       "d": 6,
+       "a": 11,
+       "win": true,
+       "cs": 50,
+       "pos": "UTILITY",
+       "lp": 30
+      },
       {
        "t": 1797254394618,
        "dur": 1974,
@@ -394,19 +407,6 @@
        "win": false,
        "cs": 31,
        "pos": "JUNGLE",
-       "lp": -10
-      },
-      {
-       "t": 1796746217606,
-       "dur": 1567,
-       "q": "Flex",
-       "champ": "Jax",
-       "k": 13,
-       "d": 11,
-       "a": 3,
-       "win": false,
-       "cs": 188,
-       "pos": "BOTTOM",
        "lp": -10
       },
       {
