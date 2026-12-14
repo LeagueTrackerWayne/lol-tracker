@@ -1,7 +1,7 @@
 {
  "version": 3,
- "asOf": "2026-12-13",
- "updated": "2026-12-13 18:55",
+ "asOf": "2026-12-14",
+ "updated": "2026-12-14 12:26",
  "personen": [
   {
    "name": "Wayne",
@@ -198,19 +198,6 @@
        "cs": 223,
        "pos": "JUNGLE",
        "lp": 20
-      },
-      {
-       "t": 1796640982637,
-       "dur": 2515,
-       "q": "Solo/Duo",
-       "champ": "Janna",
-       "k": 2,
-       "d": 6,
-       "a": 17,
-       "win": false,
-       "cs": 34,
-       "pos": "UTILITY",
-       "lp": -20
       }
      ],
      "fuenf": [
@@ -473,32 +460,6 @@
        "cs": 79,
        "pos": "UTILITY",
        "lp": 24
-      },
-      {
-       "t": 1796599609703,
-       "dur": 1681,
-       "q": "Solo/Duo",
-       "champ": "Mel",
-       "k": 7,
-       "d": 8,
-       "a": 8,
-       "win": false,
-       "cs": 46,
-       "pos": "UTILITY",
-       "lp": -3
-      },
-      {
-       "t": 1796597428820,
-       "dur": 1789,
-       "q": "Solo/Duo",
-       "champ": "Ashe",
-       "k": 7,
-       "d": 6,
-       "a": 20,
-       "win": false,
-       "cs": 98,
-       "pos": "UTILITY",
-       "lp": 0
       }
      ],
      "id": "Fides Int Iterum#VULT"
