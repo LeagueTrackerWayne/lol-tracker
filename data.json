@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 19:00",
+ "updated": "2026-12-14 19:35",
  "personen": [
   {
    "name": "Wayne",
@@ -327,10 +327,23 @@
      ],
      "flex": [
       "SILVER II",
-      57,
+      87,
       null
      ],
      "spiele": [
+      {
+       "t": 1797273288663,
+       "dur": 1447,
+       "q": "Flex",
+       "champ": "Sejuani",
+       "k": 3,
+       "d": 2,
+       "a": 10,
+       "win": true,
+       "cs": 171,
+       "pos": "JUNGLE",
+       "lp": 30
+      },
       {
        "t": 1797267806121,
        "dur": 1701,
@@ -380,19 +393,6 @@
        "a": 3,
        "win": false,
        "cs": 200,
-       "pos": "JUNGLE",
-       "lp": -10
-      },
-      {
-       "t": 1797251801704,
-       "dur": 1499,
-       "q": "Flex",
-       "champ": "Zyra",
-       "k": 6,
-       "d": 1,
-       "a": 10,
-       "win": false,
-       "cs": 246,
        "pos": "JUNGLE",
        "lp": -10
       },
