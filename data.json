@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 23:05",
+ "updated": "2026-12-14 23:15",
  "personen": [
   {
    "name": "Wayne",
@@ -273,19 +273,6 @@
        "cs": 26,
        "pos": "UTILITY",
        "lp": 19
-      },
-      {
-       "t": 1796681557974,
-       "dur": 1933,
-       "q": "Solo/Duo",
-       "champ": "Leona",
-       "k": 6,
-       "d": 4,
-       "a": 27,
-       "win": true,
-       "cs": 45,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "galastadt#euw"
