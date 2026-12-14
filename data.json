@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 12:35",
+ "updated": "2026-12-14 13:10",
  "personen": [
   {
    "name": "Wayne",
@@ -340,10 +340,23 @@
      ],
      "flex": [
       "SILVER III",
-      57,
+      87,
       null
      ],
      "spiele": [
+      {
+       "t": 1797250055250,
+       "dur": 1064,
+       "q": "Flex",
+       "champ": "Zyra",
+       "k": 1,
+       "d": 1,
+       "a": 8,
+       "win": true,
+       "cs": 157,
+       "pos": "JUNGLE",
+       "lp": 30
+      },
       {
        "t": 1797033172497,
        "dur": 1674,
@@ -406,19 +419,6 @@
        "a": 9,
        "win": true,
        "cs": 234,
-       "pos": "BOTTOM",
-       "lp": 30
-      },
-      {
-       "t": 1796663506838,
-       "dur": 1660,
-       "q": "Flex",
-       "champ": "Kaisa",
-       "k": 14,
-       "d": 9,
-       "a": 8,
-       "win": true,
-       "cs": 204,
        "pos": "BOTTOM",
        "lp": 30
       },
