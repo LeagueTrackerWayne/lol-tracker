@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 15:20",
+ "updated": "2026-12-14 16:05",
  "personen": [
   {
    "name": "Wayne",
@@ -408,19 +408,6 @@
        "cs": 31,
        "pos": "JUNGLE",
        "lp": -10
-      },
-      {
-       "t": 1796655705449,
-       "dur": 2170,
-       "q": "Solo/Duo",
-       "champ": "Zilean",
-       "k": 4,
-       "d": 8,
-       "a": 19,
-       "win": false,
-       "cs": 84,
-       "pos": "UTILITY",
-       "lp": -16
       }
      ],
      "id": "Fides Int Iterum#VULT"
