@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 22:15",
+ "updated": "2026-12-14 23:05",
  "personen": [
   {
    "name": "Wayne",
@@ -313,11 +313,24 @@
       null
      ],
      "flex": [
-      "SILVER II",
-      77,
+      "SILVER I",
+      7,
       null
      ],
      "spiele": [
+      {
+       "t": 1797285807831,
+       "dur": 1809,
+       "q": "Flex",
+       "champ": "Twitch",
+       "k": 13,
+       "d": 7,
+       "a": 5,
+       "win": true,
+       "cs": 205,
+       "pos": "BOTTOM",
+       "wechsel": true
+      },
       {
        "t": 1797275467778,
        "dur": 1374,
@@ -369,19 +382,6 @@
        "cs": 389,
        "pos": "BOTTOM",
        "wechsel": true
-      },
-      {
-       "t": 1797256651693,
-       "dur": 1618,
-       "q": "Flex",
-       "champ": "Sona",
-       "k": 6,
-       "d": 6,
-       "a": 11,
-       "win": true,
-       "cs": 50,
-       "pos": "UTILITY",
-       "lp": 30
       },
       {
        "t": 1797033172497,
