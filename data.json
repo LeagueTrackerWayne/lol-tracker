@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 17:00",
+ "updated": "2026-12-14 17:30",
  "personen": [
   {
    "name": "Wayne",
@@ -326,11 +326,24 @@
       null
      ],
      "flex": [
-      "SILVER III",
-      97,
+      "SILVER II",
+      27,
       null
      ],
      "spiele": [
+      {
+       "t": 1797265715066,
+       "dur": 2495,
+       "q": "Flex",
+       "champ": "Veigar",
+       "k": 6,
+       "d": 6,
+       "a": 10,
+       "win": true,
+       "cs": 389,
+       "pos": "BOTTOM",
+       "wechsel": true
+      },
       {
        "t": 1797256651693,
        "dur": 1618,
@@ -395,19 +408,6 @@
        "cs": 283,
        "pos": "JUNGLE",
        "lp": 24
-      },
-      {
-       "t": 1796750859195,
-       "dur": 380,
-       "q": "Flex",
-       "champ": "Karthus",
-       "k": 0,
-       "d": 3,
-       "a": 0,
-       "win": false,
-       "cs": 31,
-       "pos": "JUNGLE",
-       "lp": -10
       }
      ],
      "id": "Fides Int Iterum#VULT"
