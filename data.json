@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 13:40",
+ "updated": "2026-12-14 14:20",
  "personen": [
   {
    "name": "Wayne",
@@ -327,10 +327,23 @@
      ],
      "flex": [
       "SILVER III",
-      77,
+      67,
       null
      ],
      "spiele": [
+      {
+       "t": 1797254394618,
+       "dur": 1974,
+       "q": "Flex",
+       "champ": "Zed",
+       "k": 9,
+       "d": 14,
+       "a": 3,
+       "win": false,
+       "cs": 200,
+       "pos": "JUNGLE",
+       "lp": -10
+      },
       {
        "t": 1797251801704,
        "dur": 1499,
@@ -393,19 +406,6 @@
        "a": 3,
        "win": false,
        "cs": 188,
-       "pos": "BOTTOM",
-       "lp": -10
-      },
-      {
-       "t": 1796668230246,
-       "dur": 1566,
-       "q": "Flex",
-       "champ": "Yasuo",
-       "k": 7,
-       "d": 14,
-       "a": 6,
-       "win": false,
-       "cs": 170,
        "pos": "BOTTOM",
        "lp": -10
       },
