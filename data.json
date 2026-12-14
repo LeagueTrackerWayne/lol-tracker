@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-15",
- "updated": "2026-12-15 00:00",
+ "updated": "2026-12-15 00:20",
  "personen": [
   {
    "name": "Wayne",
@@ -73,19 +73,6 @@
        "cs": 45,
        "pos": "UTILITY",
        "lp": 61
-      },
-      {
-       "t": 1796685486352,
-       "dur": 1491,
-       "q": "Solo/Duo",
-       "champ": "Leona",
-       "k": 2,
-       "d": 7,
-       "a": 14,
-       "win": true,
-       "cs": 12,
-       "pos": "UTILITY",
-       "lp": 18
       }
      ],
      "fuenf": [
