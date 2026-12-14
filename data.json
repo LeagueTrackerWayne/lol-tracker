@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-14",
- "updated": "2026-12-14 13:10",
+ "updated": "2026-12-14 13:40",
  "personen": [
   {
    "name": "Wayne",
@@ -172,19 +172,6 @@
        "cs": 163,
        "pos": "MIDDLE",
        "wechsel": true
-      },
-      {
-       "t": 1796647106886,
-       "dur": 1628,
-       "q": "Solo/Duo",
-       "champ": "Nocturne",
-       "k": 9,
-       "d": 6,
-       "a": 10,
-       "win": true,
-       "cs": 167,
-       "pos": "JUNGLE",
-       "wechsel": true
       }
      ],
      "fuenf": [
@@ -340,10 +327,23 @@
      ],
      "flex": [
       "SILVER III",
-      87,
+      77,
       null
      ],
      "spiele": [
+      {
+       "t": 1797251801704,
+       "dur": 1499,
+       "q": "Flex",
+       "champ": "Zyra",
+       "k": 6,
+       "d": 1,
+       "a": 10,
+       "win": false,
+       "cs": 246,
+       "pos": "JUNGLE",
+       "lp": -10
+      },
       {
        "t": 1797250055250,
        "dur": 1064,
@@ -408,19 +408,6 @@
        "cs": 170,
        "pos": "BOTTOM",
        "lp": -10
-      },
-      {
-       "t": 1796665845338,
-       "dur": 1670,
-       "q": "Flex",
-       "champ": "Corki",
-       "k": 20,
-       "d": 9,
-       "a": 9,
-       "win": true,
-       "cs": 234,
-       "pos": "BOTTOM",
-       "lp": 30
       },
       {
        "t": 1796655705449,
