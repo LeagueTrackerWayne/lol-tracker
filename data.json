@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-15",
- "updated": "2026-12-15 21:35",
+ "updated": "2026-12-15 22:15",
  "personen": [
   {
    "name": "Wayne",
@@ -213,8 +213,8 @@
      "n": "galastadt",
      "solo": [
       "DIAMOND IV",
-      28,
-      "2027-01-04"
+      7,
+      "2027-01-11"
      ],
      "flex": [
       "DIAMOND IV",
@@ -222,6 +222,19 @@
       "2027-01-08"
      ],
      "spiele": [
+      {
+       "t": 1797369206906,
+       "dur": 1802,
+       "q": "Solo/Duo",
+       "champ": "Nocturne",
+       "k": 7,
+       "d": 13,
+       "a": 8,
+       "win": false,
+       "cs": 189,
+       "pos": "JUNGLE",
+       "lp": -21
+      },
       {
        "t": 1796947712588,
        "dur": 1681,
