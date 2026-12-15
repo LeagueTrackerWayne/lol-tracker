@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-15",
- "updated": "2026-12-15 18:40",
+ "updated": "2026-12-15 19:15",
  "personen": [
   {
    "name": "Wayne",
@@ -270,7 +270,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      32,
+      16,
       null
      ],
      "flex": [
@@ -279,6 +279,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797358257730,
+       "dur": 2058,
+       "q": "Solo/Duo",
+       "champ": "Naafiri",
+       "k": 8,
+       "d": 10,
+       "a": 7,
+       "win": false,
+       "cs": 221,
+       "pos": "JUNGLE",
+       "lp": -16
+      },
       {
        "t": 1797285807831,
        "dur": 1809,
