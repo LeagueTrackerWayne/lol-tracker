@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-16",
- "updated": "2026-12-16 19:18",
+ "updated": "2026-12-16 19:38",
  "personen": [
   {
    "name": "Wayne",
@@ -273,19 +273,6 @@
        "cs": 243,
        "pos": "BOTTOM",
        "lp": -7
-      },
-      {
-       "t": 1796841412798,
-       "dur": 1616,
-       "q": "Flex",
-       "champ": "Caitlyn",
-       "k": 2,
-       "d": 6,
-       "a": 5,
-       "win": false,
-       "cs": 193,
-       "pos": "BOTTOM",
-       "lp": 0
       }
      ],
      "id": "galastadt#euw"
