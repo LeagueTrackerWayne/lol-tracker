@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-16",
- "updated": "2026-12-16 19:38",
+ "updated": "2026-12-16 20:18",
  "personen": [
   {
    "name": "Wayne",
@@ -260,19 +260,6 @@
        "cs": 173,
        "pos": "BOTTOM",
        "lp": 30
-      },
-      {
-       "t": 1796843670862,
-       "dur": 1763,
-       "q": "Flex",
-       "champ": "Mel",
-       "k": 8,
-       "d": 4,
-       "a": 7,
-       "win": true,
-       "cs": 243,
-       "pos": "BOTTOM",
-       "lp": -7
       }
      ],
      "id": "galastadt#euw"
