@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-16",
- "updated": "2026-12-16 22:53",
+ "updated": "2026-12-16 23:43",
  "personen": [
   {
    "name": "Wayne",
@@ -283,7 +283,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      54,
+      77,
       null
      ],
      "flex": [
@@ -292,6 +292,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797460995618,
+       "dur": 1380,
+       "q": "Solo/Duo",
+       "champ": "Belveth",
+       "k": 4,
+       "d": 3,
+       "a": 11,
+       "win": true,
+       "cs": 209,
+       "pos": "JUNGLE",
+       "lp": 23
+      },
       {
        "t": 1797457995050,
        "dur": 1623,
@@ -343,19 +356,6 @@
        "cs": 228,
        "pos": "JUNGLE",
        "lp": -16
-      },
-      {
-       "t": 1797360732521,
-       "dur": 2163,
-       "q": "Solo/Duo",
-       "champ": "Brand",
-       "k": 9,
-       "d": 9,
-       "a": 19,
-       "win": true,
-       "cs": 265,
-       "pos": "JUNGLE",
-       "lp": 24
       },
       {
        "t": 1797285807831,
