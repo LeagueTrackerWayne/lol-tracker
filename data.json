@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 00:00",
+ "updated": "2026-12-18 00:35",
  "personen": [
   {
    "name": "Wayne",
@@ -232,19 +232,6 @@
        "a": 5,
        "win": true,
        "cs": 299,
-       "pos": "BOTTOM",
-       "lp": 30
-      },
-      {
-       "t": 1796945699401,
-       "dur": 1056,
-       "q": "Flex",
-       "champ": "Mel",
-       "k": 6,
-       "d": 1,
-       "a": 4,
-       "win": true,
-       "cs": 173,
        "pos": "BOTTOM",
        "lp": 30
       }
