@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-17",
- "updated": "2026-12-17 19:15",
+ "updated": "2026-12-17 19:50",
  "personen": [
   {
    "name": "Wayne",
@@ -282,8 +282,8 @@
     {
      "n": "Fides Int Iterum",
      "solo": [
-      "PLATINUM III",
-      6,
+      "PLATINUM IV",
+      89,
       null
      ],
      "flex": [
@@ -292,6 +292,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797533386254,
+       "dur": 1924,
+       "q": "Solo/Duo",
+       "champ": "Warwick",
+       "k": 13,
+       "d": 15,
+       "a": 5,
+       "win": false,
+       "cs": 237,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1797531222258,
        "dur": 1590,
@@ -341,19 +354,6 @@
        "a": 11,
        "win": true,
        "cs": 209,
-       "pos": "JUNGLE",
-       "lp": 23
-      },
-      {
-       "t": 1797457995050,
-       "dur": 1623,
-       "q": "Solo/Duo",
-       "champ": "Zyra",
-       "k": 9,
-       "d": 2,
-       "a": 10,
-       "win": true,
-       "cs": 276,
        "pos": "JUNGLE",
        "lp": 23
       },
