@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-17",
- "updated": "2026-12-17 18:43",
+ "updated": "2026-12-17 19:15",
  "personen": [
   {
    "name": "Wayne",
@@ -282,8 +282,8 @@
     {
      "n": "Fides Int Iterum",
      "solo": [
-      "PLATINUM IV",
-      83,
+      "PLATINUM III",
+      6,
       null
      ],
      "flex": [
@@ -292,6 +292,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797531222258,
+       "dur": 1590,
+       "q": "Solo/Duo",
+       "champ": "Belveth",
+       "k": 9,
+       "d": 8,
+       "a": 5,
+       "win": true,
+       "cs": 175,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1797529315353,
        "dur": 339,
@@ -345,19 +358,6 @@
        "lp": 23
       },
       {
-       "t": 1797455386179,
-       "dur": 1627,
-       "q": "Solo/Duo",
-       "champ": "Jax",
-       "k": 13,
-       "d": 9,
-       "a": 5,
-       "win": false,
-       "cs": 182,
-       "pos": "JUNGLE",
-       "lp": -17
-      },
-      {
        "t": 1797285807831,
        "dur": 1809,
        "q": "Flex",
@@ -408,19 +408,6 @@
        "cs": 218,
        "pos": "TOP",
        "lp": 30
-      },
-      {
-       "t": 1797265715066,
-       "dur": 2495,
-       "q": "Flex",
-       "champ": "Veigar",
-       "k": 6,
-       "d": 6,
-       "a": 10,
-       "win": true,
-       "cs": 389,
-       "pos": "BOTTOM",
-       "wechsel": true
       }
      ],
      "id": "Fides Int Iterum#VULT"
