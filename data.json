@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-17",
- "updated": "2026-12-17 22:10",
+ "updated": "2026-12-17 22:40",
  "personen": [
   {
    "name": "Wayne",
@@ -44,19 +44,6 @@
        "cs": 55,
        "pos": "UTILITY",
        "lp": -22
-      },
-      {
-       "t": 1796938722894,
-       "dur": 1709,
-       "q": "Solo/Duo",
-       "champ": "Leona",
-       "k": 4,
-       "d": 8,
-       "a": 12,
-       "win": false,
-       "cs": 35,
-       "pos": "UTILITY",
-       "lp": -23
       }
      ],
      "id": "yaui#lol"
