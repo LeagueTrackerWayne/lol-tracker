@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 19:00",
+ "updated": "2026-12-18 19:40",
  "personen": [
   {
    "name": "Wayne",
@@ -60,21 +60,7 @@
       4,
       "2026-12-29"
      ],
-     "spiele": [
-      {
-       "t": 1797014186296,
-       "dur": 1749,
-       "q": "5er-Rangliste",
-       "champ": "Braum",
-       "k": 3,
-       "d": 4,
-       "a": 17,
-       "win": true,
-       "cs": 22,
-       "pos": "UTILITY",
-       "wechsel": true
-      }
-     ],
+     "spiele": [],
      "fuenf": [
       "DIAMOND III",
       25,
