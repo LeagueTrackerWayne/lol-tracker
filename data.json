@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 18:25",
+ "updated": "2026-12-18 19:00",
  "personen": [
   {
    "name": "Wayne",
@@ -73,19 +73,6 @@
        "cs": 22,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1797011857650,
-       "dur": 2151,
-       "q": "5er-Rangliste",
-       "champ": "Seraphine",
-       "k": 2,
-       "d": 10,
-       "a": 21,
-       "win": true,
-       "cs": 45,
-       "pos": "UTILITY",
-       "lp": 61
       }
      ],
      "fuenf": [
