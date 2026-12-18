@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 22:55",
+ "updated": "2026-12-18 23:50",
  "personen": [
   {
    "name": "Wayne",
@@ -122,6 +122,19 @@
      ],
      "spiele": [
       {
+       "t": 1797633928092,
+       "dur": 1783,
+       "q": "5er-Rangliste",
+       "champ": "Lulu",
+       "k": 0,
+       "d": 8,
+       "a": 15,
+       "win": true,
+       "cs": 25,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
        "t": 1797630844309,
        "dur": 1992,
        "q": "5er-Rangliste",
@@ -227,8 +240,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND I",
-      47,
+      "MASTER I",
+      6,
       null
      ],
      "id": "waynels#lol"
