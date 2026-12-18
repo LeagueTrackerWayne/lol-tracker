@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-19",
- "updated": "2026-12-19 00:00",
+ "updated": "2026-12-19 00:25",
  "personen": [
   {
    "name": "Wayne",
@@ -62,6 +62,19 @@
      ],
      "spiele": [
       {
+       "t": 1797636293635,
+       "dur": 1604,
+       "q": "5er-Rangliste",
+       "champ": "Morgana",
+       "k": 1,
+       "d": 5,
+       "a": 21,
+       "win": true,
+       "cs": 14,
+       "pos": "UTILITY",
+       "lp": 67
+      },
+      {
        "t": 1797624127437,
        "dur": 1918,
        "q": "Flex",
@@ -103,7 +116,7 @@
      ],
      "fuenf": [
       "DIAMOND III",
-      25,
+      92,
       null
      ],
      "id": "bodohenn#euw"
