@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 22:00",
+ "updated": "2026-12-18 22:15",
  "personen": [
   {
    "name": "Wayne",
@@ -122,6 +122,19 @@
      ],
      "spiele": [
       {
+       "t": 1797628244837,
+       "dur": 1695,
+       "q": "5er-Rangliste",
+       "champ": "Karma",
+       "k": 1,
+       "d": 4,
+       "a": 16,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": 60
+      },
+      {
        "t": 1797614495546,
        "dur": 1241,
        "q": "5er-Rangliste",
@@ -202,7 +215,7 @@
      ],
      "fuenf": [
       "DIAMOND I",
-      25,
+      85,
       null
      ],
      "id": "waynels#lol"
