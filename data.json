@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 19:40",
+ "updated": "2026-12-18 19:50",
  "personen": [
   {
    "name": "Wayne",
@@ -57,10 +57,24 @@
      ],
      "flex": [
       "DIAMOND IV",
-      4,
-      "2026-12-29"
+      24,
+      "2027-01-05"
      ],
-     "spiele": [],
+     "spiele": [
+      {
+       "t": 1797619783222,
+       "dur": 1566,
+       "q": "Flex",
+       "champ": "Jax",
+       "k": 5,
+       "d": 9,
+       "a": 4,
+       "win": true,
+       "cs": 145,
+       "pos": "TOP",
+       "lp": 20
+      }
+     ],
      "fuenf": [
       "DIAMOND III",
       25,
