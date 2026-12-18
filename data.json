@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 14:00",
+ "updated": "2026-12-18 14:05",
  "personen": [
   {
    "name": "Wayne",
@@ -244,7 +244,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      95,
+      78,
       null
      ],
      "flex": [
@@ -253,6 +253,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797598905247,
+       "dur": 1961,
+       "q": "Solo/Duo",
+       "champ": "Fiora",
+       "k": 16,
+       "d": 11,
+       "a": 1,
+       "win": false,
+       "cs": 306,
+       "pos": "BOTTOM",
+       "lp": -17
+      },
       {
        "t": 1797541521689,
        "dur": 1907,
@@ -304,19 +317,6 @@
        "cs": 175,
        "pos": "JUNGLE",
        "wechsel": true
-      },
-      {
-       "t": 1797529315353,
-       "dur": 339,
-       "q": "Solo/Duo",
-       "champ": "Belveth",
-       "k": 0,
-       "d": 0,
-       "a": 0,
-       "win": true,
-       "cs": 42,
-       "pos": "JUNGLE",
-       "lp": 23
       },
       {
        "t": 1797285807831,
