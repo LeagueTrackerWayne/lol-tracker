@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 16:50",
+ "updated": "2026-12-18 17:00",
  "personen": [
   {
    "name": "Wayne",
@@ -170,19 +170,6 @@
        "a": 9,
        "win": true,
        "cs": 213,
-       "pos": "MIDDLE",
-       "wechsel": true
-      },
-      {
-       "t": 1797004797557,
-       "dur": 1619,
-       "q": "5er-Rangliste",
-       "champ": "Hwei",
-       "k": 3,
-       "d": 3,
-       "a": 9,
-       "win": true,
-       "cs": 163,
        "pos": "MIDDLE",
        "wechsel": true
       }
