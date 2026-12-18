@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-18",
- "updated": "2026-12-18 17:55",
+ "updated": "2026-12-18 18:25",
  "personen": [
   {
    "name": "Wayne",
@@ -109,6 +109,19 @@
      ],
      "spiele": [
       {
+       "t": 1797614495546,
+       "dur": 1241,
+       "q": "5er-Rangliste",
+       "champ": "Nautilus",
+       "k": 0,
+       "d": 3,
+       "a": 12,
+       "win": true,
+       "cs": 22,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
        "t": 1797612718472,
        "dur": 1748,
        "q": "5er-Rangliste",
@@ -175,8 +188,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND II",
-      66,
+      "DIAMOND I",
+      25,
       null
      ],
      "id": "waynels#lol"
