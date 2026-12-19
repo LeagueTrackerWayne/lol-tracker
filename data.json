@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-19",
- "updated": "2026-12-19 17:45",
+ "updated": "2026-12-19 18:10",
  "personen": [
   {
    "name": "Wayne",
@@ -62,6 +62,19 @@
      ],
      "spiele": [
       {
+       "t": 1797700106395,
+       "dur": 1656,
+       "q": "5er-Rangliste",
+       "champ": "Milio",
+       "k": 1,
+       "d": 3,
+       "a": 6,
+       "win": false,
+       "cs": 27,
+       "pos": "UTILITY",
+       "lp": -30
+      },
+      {
        "t": 1797636293635,
        "dur": 1604,
        "q": "5er-Rangliste",
@@ -116,7 +129,7 @@
      ],
      "fuenf": [
       "DIAMOND III",
-      92,
+      62,
       null
      ],
      "id": "bodohenn#euw"
