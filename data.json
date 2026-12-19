@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-20",
- "updated": "2026-12-20 00:00",
+ "updated": "2026-12-20 00:40",
  "personen": [
   {
    "name": "Wayne",
@@ -62,6 +62,19 @@
      ],
      "spiele": [
       {
+       "t": 1797722209242,
+       "dur": 1625,
+       "q": "5er-Rangliste",
+       "champ": "Maokai",
+       "k": 6,
+       "d": 6,
+       "a": 18,
+       "win": true,
+       "cs": 43,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
        "t": 1797720030146,
        "dur": 1418,
        "q": "5er-Rangliste",
@@ -114,19 +127,6 @@
        "lp": -30
       },
       {
-       "t": 1797636293635,
-       "dur": 1604,
-       "q": "5er-Rangliste",
-       "champ": "Morgana",
-       "k": 1,
-       "d": 5,
-       "a": 21,
-       "win": true,
-       "cs": 14,
-       "pos": "UTILITY",
-       "lp": 67
-      },
-      {
        "t": 1797624127437,
        "dur": 1918,
        "q": "Flex",
@@ -167,8 +167,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND I",
-      63,
+      "MASTER I",
+      35,
       null
      ],
      "id": "bodohenn#euw"
