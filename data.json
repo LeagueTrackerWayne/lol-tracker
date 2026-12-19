@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-19",
- "updated": "2026-12-19 18:10",
+ "updated": "2026-12-19 19:05",
  "personen": [
   {
    "name": "Wayne",
@@ -61,6 +61,18 @@
       "2027-01-15"
      ],
      "spiele": [
+      {
+       "t": 1797703516440,
+       "dur": 2260,
+       "q": "5er-Rangliste",
+       "champ": "Seraphine",
+       "k": 2,
+       "d": 7,
+       "a": 20,
+       "win": true,
+       "cs": 42,
+       "pos": "UTILITY"
+      },
       {
        "t": 1797700106395,
        "dur": 1656,
