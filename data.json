@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-19",
- "updated": "2026-12-19 19:05",
+ "updated": "2026-12-19 19:10",
  "personen": [
   {
    "name": "Wayne",
@@ -71,7 +71,8 @@
        "a": 20,
        "win": true,
        "cs": 42,
-       "pos": "UTILITY"
+       "pos": "UTILITY",
+       "wechsel": true
       },
       {
        "t": 1797700106395,
@@ -140,8 +141,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND III",
-      62,
+      "DIAMOND II",
+      27,
       null
      ],
      "id": "bodohenn#euw"
