@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-19",
- "updated": "2026-12-19 23:10",
+ "updated": "2026-12-19 23:45",
  "personen": [
   {
    "name": "Wayne",
@@ -61,6 +61,19 @@
       "2027-01-15"
      ],
      "spiele": [
+      {
+       "t": 1797720030146,
+       "dur": 1418,
+       "q": "5er-Rangliste",
+       "champ": "Braum",
+       "k": 0,
+       "d": 2,
+       "a": 23,
+       "win": true,
+       "cs": 16,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1797717987100,
        "dur": 2013,
@@ -154,8 +167,8 @@
       }
      ],
      "fuenf": [
-      "DIAMOND II",
-      94,
+      "DIAMOND I",
+      63,
       null
      ],
      "id": "bodohenn#euw"
