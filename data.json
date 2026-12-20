@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-20",
- "updated": "2026-12-20 20:50",
+ "updated": "2026-12-20 21:25",
  "personen": [
   {
    "name": "Wayne",
@@ -182,10 +182,23 @@
      ],
      "flex": [
       "DIAMOND I",
-      70,
+      51,
       "2027-01-17"
      ],
      "spiele": [
+      {
+       "t": 1797798035326,
+       "dur": 1174,
+       "q": "Flex",
+       "champ": "Amumu",
+       "k": 0,
+       "d": 3,
+       "a": 7,
+       "win": false,
+       "cs": 31,
+       "pos": "UTILITY",
+       "lp": -19
+      },
       {
        "t": 1797796151762,
        "dur": 1850,
@@ -237,19 +250,6 @@
        "cs": 34,
        "pos": "UTILITY",
        "lp": 22
-      },
-      {
-       "t": 1797767978689,
-       "dur": 1432,
-       "q": "Flex",
-       "champ": "Thresh",
-       "k": 2,
-       "d": 0,
-       "a": 19,
-       "win": true,
-       "cs": 23,
-       "pos": "UTILITY",
-       "wechsel": true
       },
       {
        "t": 1797633928092,
