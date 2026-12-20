@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-20",
- "updated": "2026-12-20 13:45",
+ "updated": "2026-12-20 14:25",
  "personen": [
   {
    "name": "Wayne",
@@ -182,10 +182,23 @@
      ],
      "flex": [
       "DIAMOND I",
-      44,
+      66,
       "2027-01-17"
      ],
      "spiele": [
+      {
+       "t": 1797772839729,
+       "dur": 1589,
+       "q": "Flex",
+       "champ": "Leona",
+       "k": 0,
+       "d": 5,
+       "a": 15,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "lp": 22
+      },
       {
        "t": 1797770622942,
        "dur": 1996,
@@ -315,19 +328,6 @@
        "cs": 32,
        "pos": "UTILITY",
        "lp": 22
-      },
-      {
-       "t": 1797170470722,
-       "dur": 1423,
-       "q": "Flex",
-       "champ": "Seraphine",
-       "k": 3,
-       "d": 4,
-       "a": 16,
-       "win": true,
-       "cs": 25,
-       "pos": "UTILITY",
-       "lp": 21
       }
      ],
      "fuenf": [
