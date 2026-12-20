@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-20",
- "updated": "2026-12-20 14:25",
+ "updated": "2026-12-20 14:50",
  "personen": [
   {
    "name": "Wayne",
@@ -182,10 +182,23 @@
      ],
      "flex": [
       "DIAMOND I",
-      66,
+      48,
       "2027-01-17"
      ],
      "spiele": [
+      {
+       "t": 1797774326644,
+       "dur": 1101,
+       "q": "Flex",
+       "champ": "Lulu",
+       "k": 0,
+       "d": 3,
+       "a": 6,
+       "win": false,
+       "cs": 19,
+       "pos": "UTILITY",
+       "lp": -18
+      },
       {
        "t": 1797772839729,
        "dur": 1589,
@@ -313,19 +326,6 @@
        "a": 14,
        "win": true,
        "cs": 25,
-       "pos": "UTILITY",
-       "lp": 22
-      },
-      {
-       "t": 1797172926208,
-       "dur": 1610,
-       "q": "Flex",
-       "champ": "Morgana",
-       "k": 3,
-       "d": 2,
-       "a": 21,
-       "win": true,
-       "cs": 32,
        "pos": "UTILITY",
        "lp": 22
       }
