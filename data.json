@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-20",
- "updated": "2026-12-20 01:35",
+ "updated": "2026-12-20 02:05",
  "personen": [
   {
    "name": "Wayne",
@@ -383,6 +383,18 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797728684832,
+       "dur": 1970,
+       "q": "5er-Rangliste",
+       "champ": "Zyra",
+       "k": 9,
+       "d": 3,
+       "a": 8,
+       "win": false,
+       "cs": 231,
+       "pos": "JUNGLE"
+      },
       {
        "t": 1797598905247,
        "dur": 1961,
