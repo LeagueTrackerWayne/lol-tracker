@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 01:50",
+ "updated": "2026-12-21 02:30",
  "personen": [
   {
    "name": "Wayne",
@@ -400,7 +400,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      78,
+      60,
       null
      ],
      "flex": [
@@ -409,6 +409,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797816330402,
+       "dur": 1243,
+       "q": "Solo/Duo",
+       "champ": "Akali",
+       "k": 3,
+       "d": 7,
+       "a": 0,
+       "win": false,
+       "cs": 155,
+       "pos": "MIDDLE",
+       "lp": -18
+      },
       {
        "t": 1797728684832,
        "dur": 1970,
@@ -470,19 +483,6 @@
        "a": 5,
        "win": false,
        "cs": 237,
-       "pos": "JUNGLE",
-       "wechsel": true
-      },
-      {
-       "t": 1797531222258,
-       "dur": 1590,
-       "q": "Solo/Duo",
-       "champ": "Belveth",
-       "k": 9,
-       "d": 8,
-       "a": 5,
-       "win": true,
-       "cs": 175,
        "pos": "JUNGLE",
        "wechsel": true
       },
