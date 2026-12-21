@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 19:35",
+ "updated": "2026-12-21 20:15",
  "personen": [
   {
    "name": "Wayne",
@@ -498,19 +498,6 @@
        "cs": 205,
        "pos": "BOTTOM",
        "wechsel": true
-      },
-      {
-       "t": 1797275467778,
-       "dur": 1374,
-       "q": "Flex",
-       "champ": "Rengar",
-       "k": 9,
-       "d": 7,
-       "a": 3,
-       "win": false,
-       "cs": 150,
-       "pos": "JUNGLE",
-       "lp": -10
       }
      ],
      "id": "Fides Int Iterum#VULT"
