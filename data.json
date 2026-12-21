@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 22:35",
+ "updated": "2026-12-21 23:05",
  "personen": [
   {
    "name": "Wayne",
@@ -498,19 +498,6 @@
        "cs": 306,
        "pos": "BOTTOM",
        "lp": -17
-      },
-      {
-       "t": 1797285807831,
-       "dur": 1809,
-       "q": "Flex",
-       "champ": "Twitch",
-       "k": 13,
-       "d": 7,
-       "a": 5,
-       "win": true,
-       "cs": 205,
-       "pos": "BOTTOM",
-       "wechsel": true
       }
      ],
      "id": "Fides Int Iterum#VULT"
