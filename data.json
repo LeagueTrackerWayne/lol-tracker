@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 19:10",
+ "updated": "2026-12-21 19:35",
  "personen": [
   {
    "name": "Wayne",
@@ -511,19 +511,6 @@
        "cs": 150,
        "pos": "JUNGLE",
        "lp": -10
-      },
-      {
-       "t": 1797273288663,
-       "dur": 1447,
-       "q": "Flex",
-       "champ": "Sejuani",
-       "k": 3,
-       "d": 2,
-       "a": 10,
-       "win": true,
-       "cs": 171,
-       "pos": "JUNGLE",
-       "lp": 30
       }
      ],
      "id": "Fides Int Iterum#VULT"
