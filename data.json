@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 17:45",
+ "updated": "2026-12-21 18:05",
  "personen": [
   {
    "name": "Wayne",
@@ -523,19 +523,6 @@
        "win": true,
        "cs": 171,
        "pos": "JUNGLE",
-       "lp": 30
-      },
-      {
-       "t": 1797267806121,
-       "dur": 1701,
-       "q": "Flex",
-       "champ": "Tryndamere",
-       "k": 4,
-       "d": 9,
-       "a": 3,
-       "win": true,
-       "cs": 218,
-       "pos": "TOP",
        "lp": 30
       }
      ],
