@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 12:25",
+ "updated": "2026-12-21 13:10",
  "personen": [
   {
    "name": "Wayne",
@@ -400,7 +400,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      42,
+      64,
       null
      ],
      "flex": [
@@ -409,6 +409,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797854950060,
+       "dur": 2242,
+       "q": "Solo/Duo",
+       "champ": "Zyra",
+       "k": 7,
+       "d": 16,
+       "a": 6,
+       "win": true,
+       "cs": 231,
+       "pos": "MIDDLE",
+       "lp": 22
+      },
       {
        "t": 1797819069305,
        "dur": 2202,
@@ -472,19 +485,6 @@
        "cs": 309,
        "pos": "BOTTOM",
        "lp": 23
-      },
-      {
-       "t": 1797535621101,
-       "dur": 1823,
-       "q": "Solo/Duo",
-       "champ": "Naafiri",
-       "k": 11,
-       "d": 9,
-       "a": 5,
-       "win": false,
-       "cs": 217,
-       "pos": "JUNGLE",
-       "lp": -17
       },
       {
        "t": 1797285807831,
