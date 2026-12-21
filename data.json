@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 18:05",
+ "updated": "2026-12-21 18:15",
  "personen": [
   {
    "name": "Wayne",
@@ -400,7 +400,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      64,
+      46,
       null
      ],
      "flex": [
@@ -409,6 +409,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797873053424,
+       "dur": 2068,
+       "q": "Solo/Duo",
+       "champ": "Hecarim",
+       "k": 7,
+       "d": 7,
+       "a": 7,
+       "win": false,
+       "cs": 249,
+       "pos": "JUNGLE",
+       "lp": -18
+      },
       {
        "t": 1797854950060,
        "dur": 2242,
@@ -472,19 +485,6 @@
        "cs": 306,
        "pos": "BOTTOM",
        "lp": -17
-      },
-      {
-       "t": 1797541521689,
-       "dur": 1907,
-       "q": "Solo/Duo",
-       "champ": "Yasuo",
-       "k": 14,
-       "d": 10,
-       "a": 4,
-       "win": true,
-       "cs": 309,
-       "pos": "BOTTOM",
-       "lp": 23
       },
       {
        "t": 1797285807831,
