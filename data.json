@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-21",
- "updated": "2026-12-21 02:30",
+ "updated": "2026-12-21 03:15",
  "personen": [
   {
    "name": "Wayne",
@@ -400,7 +400,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      60,
+      42,
       null
      ],
      "flex": [
@@ -409,6 +409,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1797819069305,
+       "dur": 2202,
+       "q": "Solo/Duo",
+       "champ": "Samira",
+       "k": 13,
+       "d": 14,
+       "a": 5,
+       "win": false,
+       "cs": 262,
+       "pos": "MIDDLE",
+       "lp": -18
+      },
       {
        "t": 1797816330402,
        "dur": 1243,
@@ -472,19 +485,6 @@
        "cs": 217,
        "pos": "JUNGLE",
        "lp": -17
-      },
-      {
-       "t": 1797533386254,
-       "dur": 1924,
-       "q": "Solo/Duo",
-       "champ": "Warwick",
-       "k": 13,
-       "d": 15,
-       "a": 5,
-       "win": false,
-       "cs": 237,
-       "pos": "JUNGLE",
-       "wechsel": true
       },
       {
        "t": 1797285807831,
