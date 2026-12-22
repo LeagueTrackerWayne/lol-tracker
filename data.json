@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-22",
- "updated": "2026-12-22 15:25",
+ "updated": "2026-12-22 16:05",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND IV",
-      81,
+      71,
       "2027-01-19"
      ],
      "spiele": [
+      {
+       "t": 1797951801802,
+       "dur": 1925,
+       "q": "Flex",
+       "champ": "Camille",
+       "k": 3,
+       "d": 8,
+       "a": 7,
+       "win": false,
+       "cs": 25,
+       "pos": "UTILITY",
+       "lp": -10
+      },
       {
        "t": 1797949351963,
        "dur": 2150,
