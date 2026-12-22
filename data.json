@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-22",
- "updated": "2026-12-22 09:10",
+ "updated": "2026-12-22 09:15",
  "personen": [
   {
    "name": "Wayne",
@@ -434,6 +434,99 @@
      ],
      "spiele": [],
      "id": "unkelwayne#lol"
+    },
+    {
+     "n": "Fides Int Iterum",
+     "solo": [
+      "PLATINUM IV",
+      46,
+      null
+     ],
+     "flex": [
+      "SILVER I",
+      7,
+      null
+     ],
+     "spiele": [
+      {
+       "t": 1797873053424,
+       "dur": 2068,
+       "q": "Solo/Duo",
+       "champ": "Hecarim",
+       "k": 7,
+       "d": 7,
+       "a": 7,
+       "win": false,
+       "cs": 249,
+       "pos": "JUNGLE",
+       "lp": -18
+      },
+      {
+       "t": 1797854950060,
+       "dur": 2242,
+       "q": "Solo/Duo",
+       "champ": "Zyra",
+       "k": 7,
+       "d": 16,
+       "a": 6,
+       "win": true,
+       "cs": 231,
+       "pos": "MIDDLE",
+       "lp": 22
+      },
+      {
+       "t": 1797819069305,
+       "dur": 2202,
+       "q": "Solo/Duo",
+       "champ": "Samira",
+       "k": 13,
+       "d": 14,
+       "a": 5,
+       "win": false,
+       "cs": 262,
+       "pos": "MIDDLE",
+       "lp": -18
+      },
+      {
+       "t": 1797816330402,
+       "dur": 1243,
+       "q": "Solo/Duo",
+       "champ": "Akali",
+       "k": 3,
+       "d": 7,
+       "a": 0,
+       "win": false,
+       "cs": 155,
+       "pos": "MIDDLE",
+       "lp": -18
+      },
+      {
+       "t": 1797728684832,
+       "dur": 1970,
+       "q": "5er-Rangliste",
+       "champ": "Zyra",
+       "k": 9,
+       "d": 3,
+       "a": 8,
+       "win": false,
+       "cs": 231,
+       "pos": "JUNGLE"
+      },
+      {
+       "t": 1797598905247,
+       "dur": 1961,
+       "q": "Solo/Duo",
+       "champ": "Fiora",
+       "k": 16,
+       "d": 11,
+       "a": 1,
+       "win": false,
+       "cs": 306,
+       "pos": "BOTTOM",
+       "lp": -17
+      }
+     ],
+     "id": "Fides Int Iterum#VULT"
     }
    ]
   }
