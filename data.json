@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 00:00",
+ "updated": "2026-12-25 00:15",
  "personen": [
   {
    "name": "Wayne",
@@ -10,8 +10,8 @@
      "n": "yaui",
      "solo": [
       "DIAMOND IV",
-      11,
-      "2027-01-01"
+      0,
+      "2027-01-08"
      ],
      "flex": [
       "DIAMOND III",
@@ -19,6 +19,19 @@
       "2027-01-21"
      ],
      "spiele": [
+      {
+       "t": 1798153974539,
+       "dur": 2022,
+       "q": "Solo/Duo",
+       "champ": "Morgana",
+       "k": 2,
+       "d": 5,
+       "a": 17,
+       "win": false,
+       "cs": 75,
+       "pos": "UTILITY",
+       "lp": -11
+      },
       {
        "t": 1798131337329,
        "dur": 1740,
