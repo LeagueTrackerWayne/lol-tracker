@@ -1,92 +1,11 @@
 {
  "version": 3,
  "asOf": "2026-12-24",
- "updated": "2026-12-24 09:19",
+ "updated": "2026-12-24 09:25",
  "personen": [
   {
    "name": "Wayne",
    "accounts": [
-    {
-     "n": "yaui",
-     "solo": [
-      "DIAMOND IV",
-      11,
-      "2027-01-01"
-     ],
-     "flex": [
-      "DIAMOND IV",
-      90,
-      "2027-01-20"
-     ],
-     "spiele": [
-      {
-       "t": 1798044291151,
-       "dur": 1749,
-       "q": "Flex",
-       "champ": "Braum",
-       "k": 1,
-       "d": 12,
-       "a": 16,
-       "win": false,
-       "cs": 34,
-       "pos": "UTILITY",
-       "wechsel": true
-      },
-      {
-       "t": 1798042162516,
-       "dur": 1668,
-       "q": "Flex",
-       "champ": "Nautilus",
-       "k": 8,
-       "d": 5,
-       "a": 21,
-       "win": true,
-       "cs": 24,
-       "pos": "UTILITY",
-       "wechsel": true
-      },
-      {
-       "t": 1797951801802,
-       "dur": 1925,
-       "q": "Flex",
-       "champ": "Camille",
-       "k": 3,
-       "d": 8,
-       "a": 7,
-       "win": false,
-       "cs": 25,
-       "pos": "UTILITY",
-       "lp": -10
-      },
-      {
-       "t": 1797949351963,
-       "dur": 2150,
-       "q": "Flex",
-       "champ": "Sylas",
-       "k": 3,
-       "d": 10,
-       "a": 9,
-       "win": false,
-       "cs": 35,
-       "pos": "UTILITY",
-       "lp": -10
-      },
-      {
-       "t": 1797946885432,
-       "dur": 2153,
-       "q": "Flex",
-       "champ": "Blitzcrank",
-       "k": 1,
-       "d": 2,
-       "a": 24,
-       "win": true,
-       "cs": 50,
-       "pos": "UTILITY",
-       "lp": 30
-      }
-     ],
-     "id": "yaui#lol"
-    },
     {
      "n": "bodohenn",
      "solo": [
