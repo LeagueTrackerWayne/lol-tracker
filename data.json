@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-24",
- "updated": "2026-12-24 09:15",
+ "updated": "2026-12-24 09:19",
  "personen": [
   {
    "name": "Wayne",
@@ -388,6 +388,21 @@
       null
      ],
      "id": "waynels#lol"
+    },
+    {
+     "n": "unkelwayne",
+     "solo": [
+      "EMERALD II",
+      73,
+      null
+     ],
+     "flex": [
+      "DIAMOND III",
+      55,
+      "2026-12-26"
+     ],
+     "spiele": [],
+     "id": "unkelwayne#TÜV"
     },
     {
      "n": "galastadt",
