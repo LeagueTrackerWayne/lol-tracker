@@ -1,7 +1,7 @@
 {
  "version": 3,
- "asOf": "2026-12-24",
- "updated": "2026-12-24 14:54",
+ "asOf": "2026-12-25",
+ "updated": "2026-12-25 00:00",
  "personen": [
   {
    "name": "Wayne",
@@ -14,11 +14,36 @@
       "2027-01-01"
      ],
      "flex": [
-      "DIAMOND IV",
-      90,
-      "2027-01-20"
+      "DIAMOND III",
+      8,
+      "2027-01-21"
      ],
      "spiele": [
+      {
+       "t": 1798131337329,
+       "dur": 1740,
+       "q": "Flex",
+       "champ": "Nidalee",
+       "k": 1,
+       "d": 5,
+       "a": 13,
+       "win": false,
+       "cs": 35,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
+      {
+       "t": 1798128870107,
+       "dur": 1437,
+       "q": "Flex",
+       "champ": "Amumu",
+       "k": 2,
+       "d": 4,
+       "a": 17,
+       "win": true,
+       "cs": 38,
+       "pos": "UTILITY"
+      },
       {
        "t": 1798044291151,
        "dur": 1749,
@@ -57,32 +82,6 @@
        "cs": 25,
        "pos": "UTILITY",
        "lp": -10
-      },
-      {
-       "t": 1797949351963,
-       "dur": 2150,
-       "q": "Flex",
-       "champ": "Sylas",
-       "k": 3,
-       "d": 10,
-       "a": 9,
-       "win": false,
-       "cs": 35,
-       "pos": "UTILITY",
-       "lp": -10
-      },
-      {
-       "t": 1797946885432,
-       "dur": 2153,
-       "q": "Flex",
-       "champ": "Blitzcrank",
-       "k": 1,
-       "d": 2,
-       "a": 24,
-       "win": true,
-       "cs": 50,
-       "pos": "UTILITY",
-       "lp": 30
       }
      ],
      "id": "yaui#lol"
@@ -438,7 +437,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      68,
+      30,
       null
      ],
      "flex": [
@@ -447,6 +446,44 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1798148592315,
+       "dur": 1763,
+       "q": "Solo/Duo",
+       "champ": "Irelia",
+       "k": 10,
+       "d": 10,
+       "a": 2,
+       "win": false,
+       "cs": 262,
+       "pos": "BOTTOM",
+       "lp": -38,
+       "lpn": 3
+      },
+      {
+       "t": 1798146359418,
+       "dur": 1159,
+       "q": "Solo/Duo",
+       "champ": "Irelia",
+       "k": 3,
+       "d": 8,
+       "a": 2,
+       "win": false,
+       "cs": 139,
+       "pos": "BOTTOM"
+      },
+      {
+       "t": 1798144686837,
+       "dur": 523,
+       "q": "Solo/Duo",
+       "champ": "Irelia",
+       "k": 2,
+       "d": 5,
+       "a": 2,
+       "win": false,
+       "cs": 61,
+       "pos": "BOTTOM"
+      },
       {
        "t": 1798117148389,
        "dur": 2225,
@@ -471,45 +508,6 @@
        "win": false,
        "cs": 249,
        "pos": "JUNGLE",
-       "lp": -18
-      },
-      {
-       "t": 1797854950060,
-       "dur": 2242,
-       "q": "Solo/Duo",
-       "champ": "Zyra",
-       "k": 7,
-       "d": 16,
-       "a": 6,
-       "win": true,
-       "cs": 231,
-       "pos": "MIDDLE",
-       "lp": 22
-      },
-      {
-       "t": 1797819069305,
-       "dur": 2202,
-       "q": "Solo/Duo",
-       "champ": "Samira",
-       "k": 13,
-       "d": 14,
-       "a": 5,
-       "win": false,
-       "cs": 262,
-       "pos": "MIDDLE",
-       "lp": -18
-      },
-      {
-       "t": 1797816330402,
-       "dur": 1243,
-       "q": "Solo/Duo",
-       "champ": "Akali",
-       "k": 3,
-       "d": 7,
-       "a": 0,
-       "win": false,
-       "cs": 155,
-       "pos": "MIDDLE",
        "lp": -18
       },
       {
