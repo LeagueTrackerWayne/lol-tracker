@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-24",
- "updated": "2026-12-24 13:09",
+ "updated": "2026-12-24 13:59",
  "personen": [
   {
    "name": "Wayne",
@@ -438,7 +438,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      46,
+      68,
       null
      ],
      "flex": [
@@ -447,6 +447,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1798117148389,
+       "dur": 2225,
+       "q": "Solo/Duo",
+       "champ": "Twitch",
+       "k": 17,
+       "d": 5,
+       "a": 1,
+       "win": true,
+       "cs": 354,
+       "pos": "BOTTOM",
+       "lp": 22
+      },
       {
        "t": 1797873053424,
        "dur": 2068,
@@ -510,19 +523,6 @@
        "win": false,
        "cs": 231,
        "pos": "JUNGLE"
-      },
-      {
-       "t": 1797598905247,
-       "dur": 1961,
-       "q": "Solo/Duo",
-       "champ": "Fiora",
-       "k": 16,
-       "d": 11,
-       "a": 1,
-       "win": false,
-       "cs": 306,
-       "pos": "BOTTOM",
-       "lp": -17
       }
      ],
      "id": "Fides Int Iterum#VULT"
