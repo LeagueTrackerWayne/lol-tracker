@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 19:50",
+ "updated": "2026-12-25 20:30",
  "personen": [
   {
    "name": "Wayne",
@@ -14,11 +14,24 @@
       "2027-01-08"
      ],
      "flex": [
-      "DIAMOND III",
-      12,
+      "DIAMOND IV",
+      99,
       "2027-01-22"
      ],
      "spiele": [
+      {
+       "t": 1798226786747,
+       "dur": 1194,
+       "q": "Flex",
+       "champ": "Braum",
+       "k": 1,
+       "d": 6,
+       "a": 2,
+       "win": false,
+       "cs": 29,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1798220108131,
        "dur": 1685,
@@ -83,18 +96,6 @@
        "cs": 35,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1798128870107,
-       "dur": 1437,
-       "q": "Flex",
-       "champ": "Amumu",
-       "k": 2,
-       "d": 4,
-       "a": 17,
-       "win": true,
-       "cs": 38,
-       "pos": "UTILITY"
       }
      ],
      "id": "yaui#lol"
@@ -228,19 +229,6 @@
        "cs": 210,
        "pos": "TOP",
        "lp": -4
-      },
-      {
-       "t": 1797621929838,
-       "dur": 1890,
-       "q": "Flex",
-       "champ": "Garen",
-       "k": 3,
-       "d": 10,
-       "a": 12,
-       "win": false,
-       "cs": 207,
-       "pos": "TOP",
-       "lp": -20
       }
      ],
      "fuenf": [
