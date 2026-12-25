@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 21:05",
+ "updated": "2026-12-25 21:35",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND III",
-      26,
+      13,
       "2027-01-22"
      ],
      "spiele": [
+      {
+       "t": 1798230651188,
+       "dur": 1430,
+       "q": "Flex",
+       "champ": "Mel",
+       "k": 4,
+       "d": 5,
+       "a": 3,
+       "win": false,
+       "cs": 60,
+       "pos": "UTILITY",
+       "lp": -13
+      },
       {
        "t": 1798228819732,
        "dur": 1666,
@@ -69,19 +82,6 @@
        "win": true,
        "cs": 25,
        "pos": "UTILITY",
-       "wechsel": true
-      },
-      {
-       "t": 1798216354654,
-       "dur": 1900,
-       "q": "Flex",
-       "champ": "Caitlyn",
-       "k": 2,
-       "d": 7,
-       "a": 4,
-       "win": false,
-       "cs": 227,
-       "pos": "BOTTOM",
        "wechsel": true
       },
       {
