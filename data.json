@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 18:05",
+ "updated": "2026-12-25 18:25",
  "personen": [
   {
    "name": "Wayne",
@@ -379,19 +379,6 @@
        "cs": 29,
        "pos": "UTILITY",
        "lp": 60
-      },
-      {
-       "t": 1797614495546,
-       "dur": 1241,
-       "q": "5er-Rangliste",
-       "champ": "Nautilus",
-       "k": 0,
-       "d": 3,
-       "a": 12,
-       "win": true,
-       "cs": 22,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "fuenf": [
