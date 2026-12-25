@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 01:10",
+ "updated": "2026-12-25 01:30",
  "personen": [
   {
    "name": "Wayne",
@@ -103,8 +103,8 @@
      "n": "bodohenn",
      "solo": [
       "DIAMOND IV",
-      61,
-      "2026-12-29"
+      39,
+      "2027-01-05"
      ],
      "flex": [
       "DIAMOND IV",
@@ -112,6 +112,19 @@
       "2027-01-15"
      ],
      "spiele": [
+      {
+       "t": 1798158324080,
+       "dur": 2077,
+       "q": "Solo/Duo",
+       "champ": "Nocturne",
+       "k": 6,
+       "d": 9,
+       "a": 6,
+       "win": false,
+       "cs": 250,
+       "pos": "JUNGLE",
+       "lp": -22
+      },
       {
        "t": 1797894324982,
        "dur": 1612,
