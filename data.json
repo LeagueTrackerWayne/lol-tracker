@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 22:15",
+ "updated": "2026-12-25 22:55",
  "personen": [
   {
    "name": "Wayne",
@@ -315,19 +315,6 @@
        "cs": 25,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1797630844309,
-       "dur": 1992,
-       "q": "5er-Rangliste",
-       "champ": "Bard",
-       "k": 1,
-       "d": 12,
-       "a": 14,
-       "win": false,
-       "cs": 27,
-       "pos": "UTILITY",
-       "lp": -38
       }
      ],
      "fuenf": [
