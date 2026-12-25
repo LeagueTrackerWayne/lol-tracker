@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 16:50",
+ "updated": "2026-12-25 17:35",
  "personen": [
   {
    "name": "Wayne",
@@ -14,11 +14,24 @@
       "2027-01-08"
      ],
      "flex": [
-      "DIAMOND III",
-      8,
-      "2027-01-21"
+      "DIAMOND IV",
+      96,
+      "2027-01-22"
      ],
      "spiele": [
+      {
+       "t": 1798216354654,
+       "dur": 1900,
+       "q": "Flex",
+       "champ": "Caitlyn",
+       "k": 2,
+       "d": 7,
+       "a": 4,
+       "win": false,
+       "cs": 227,
+       "pos": "BOTTOM",
+       "wechsel": true
+      },
       {
        "t": 1798153974539,
        "dur": 2022,
@@ -82,19 +95,6 @@
        "cs": 24,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1797951801802,
-       "dur": 1925,
-       "q": "Flex",
-       "champ": "Camille",
-       "k": 3,
-       "d": 8,
-       "a": 7,
-       "win": false,
-       "cs": 25,
-       "pos": "UTILITY",
-       "lp": -10
       }
      ],
      "id": "yaui#lol"
