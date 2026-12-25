@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 23:45",
+ "updated": "2026-12-25 23:50",
  "personen": [
   {
    "name": "Wayne",
@@ -302,19 +302,6 @@
        "cs": 19,
        "pos": "UTILITY",
        "lp": -18
-      },
-      {
-       "t": 1797633928092,
-       "dur": 1783,
-       "q": "5er-Rangliste",
-       "champ": "Lulu",
-       "k": 0,
-       "d": 8,
-       "a": 15,
-       "win": true,
-       "cs": 25,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "fuenf": [
