@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 18:25",
+ "updated": "2026-12-25 18:40",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND III",
-      24,
+      12,
       "2027-01-22"
      ],
      "spiele": [
+      {
+       "t": 1798220108131,
+       "dur": 1685,
+       "q": "Flex",
+       "champ": "Nautilus",
+       "k": 2,
+       "d": 7,
+       "a": 15,
+       "win": false,
+       "cs": 28,
+       "pos": "UTILITY",
+       "lp": -12
+      },
       {
        "t": 1798218149784,
        "dur": 1156,
@@ -82,19 +95,6 @@
        "win": true,
        "cs": 38,
        "pos": "UTILITY"
-      },
-      {
-       "t": 1798044291151,
-       "dur": 1749,
-       "q": "Flex",
-       "champ": "Braum",
-       "k": 1,
-       "d": 12,
-       "a": 16,
-       "win": false,
-       "cs": 34,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "yaui#lol"
