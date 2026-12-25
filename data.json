@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 01:30",
+ "updated": "2026-12-25 02:05",
  "personen": [
   {
    "name": "Wayne",
@@ -103,8 +103,8 @@
      "n": "bodohenn",
      "solo": [
       "DIAMOND IV",
-      39,
-      "2027-01-05"
+      17,
+      "2027-01-12"
      ],
      "flex": [
       "DIAMOND IV",
@@ -112,6 +112,19 @@
       "2027-01-15"
      ],
      "spiele": [
+      {
+       "t": 1798160552678,
+       "dur": 1784,
+       "q": "Solo/Duo",
+       "champ": "Malphite",
+       "k": 2,
+       "d": 10,
+       "a": 5,
+       "win": false,
+       "cs": 190,
+       "pos": "JUNGLE",
+       "lp": -22
+      },
       {
        "t": 1798158324080,
        "dur": 2077,
