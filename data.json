@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 20:30",
+ "updated": "2026-12-25 21:05",
  "personen": [
   {
    "name": "Wayne",
@@ -14,11 +14,24 @@
       "2027-01-08"
      ],
      "flex": [
-      "DIAMOND IV",
-      99,
+      "DIAMOND III",
+      26,
       "2027-01-22"
      ],
      "spiele": [
+      {
+       "t": 1798228819732,
+       "dur": 1666,
+       "q": "Flex",
+       "champ": "Morgana",
+       "k": 1,
+       "d": 4,
+       "a": 15,
+       "win": true,
+       "cs": 25,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1798226786747,
        "dur": 1194,
@@ -83,19 +96,6 @@
        "cs": 75,
        "pos": "UTILITY",
        "lp": -11
-      },
-      {
-       "t": 1798131337329,
-       "dur": 1740,
-       "q": "Flex",
-       "champ": "Nidalee",
-       "k": 1,
-       "d": 5,
-       "a": 13,
-       "win": false,
-       "cs": 35,
-       "pos": "UTILITY",
-       "wechsel": true
       }
      ],
      "id": "yaui#lol"
@@ -216,19 +216,6 @@
        "cs": 27,
        "pos": "UTILITY",
        "lp": -30
-      },
-      {
-       "t": 1797624127437,
-       "dur": 1918,
-       "q": "Flex",
-       "champ": "Malphite",
-       "k": 1,
-       "d": 5,
-       "a": 8,
-       "win": false,
-       "cs": 210,
-       "pos": "TOP",
-       "lp": -4
       }
      ],
      "fuenf": [
