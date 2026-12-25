@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-25",
- "updated": "2026-12-25 14:55",
+ "updated": "2026-12-25 15:00",
  "personen": [
   {
    "name": "Wayne",
@@ -405,19 +405,6 @@
        "cs": 14,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1797602364414,
-       "dur": 1789,
-       "q": "Solo/Duo",
-       "champ": "Nocturne",
-       "k": 10,
-       "d": 7,
-       "a": 11,
-       "win": true,
-       "cs": 229,
-       "pos": "JUNGLE",
-       "lp": 20
       }
      ],
      "fuenf": [
