@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 23:10",
+ "updated": "2026-12-26 23:45",
  "personen": [
   {
    "name": "Wayne",
@@ -191,18 +191,6 @@
        "a": 18,
        "win": true,
        "cs": 43,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1797720030146,
-       "dur": 1418,
-       "q": "5er-Rangliste",
-       "champ": "Braum",
-       "k": 0,
-       "d": 2,
-       "a": 23,
-       "win": true,
-       "cs": 16,
        "pos": "UTILITY"
       }
      ],
