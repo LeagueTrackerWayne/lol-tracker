@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 09:25",
+ "updated": "2026-12-26 10:22",
  "personen": [
   {
    "name": "Wayne",
@@ -337,21 +337,6 @@
      ],
      "spiele": [],
      "id": "unkelwayne#TÜV"
-    },
-    {
-     "n": "galastadt",
-     "solo": [
-      "DIAMOND IV",
-      7,
-      "2027-01-11"
-     ],
-     "flex": [
-      "DIAMOND IV",
-      90,
-      "2027-01-08"
-     ],
-     "spiele": [],
-     "id": "galastadt#euw"
     },
     {
      "n": "unkelwayne",
