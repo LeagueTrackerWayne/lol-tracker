@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 02:45",
+ "updated": "2026-12-26 03:00",
  "personen": [
   {
    "name": "Wayne",
@@ -19,6 +19,18 @@
       "2027-01-23"
      ],
      "spiele": [
+      {
+       "t": 1798250149791,
+       "dur": 1536,
+       "q": "5er-Rangliste",
+       "champ": "Morgana",
+       "k": 3,
+       "d": 6,
+       "a": 17,
+       "win": true,
+       "cs": 28,
+       "pos": "UTILITY"
+      },
       {
        "t": 1798240610739,
        "dur": 1430,
