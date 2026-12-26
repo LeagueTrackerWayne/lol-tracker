@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 17:35",
+ "updated": "2026-12-26 18:10",
  "personen": [
   {
    "name": "Wayne",
@@ -239,19 +239,6 @@
        "cs": 42,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1797700106395,
-       "dur": 1656,
-       "q": "5er-Rangliste",
-       "champ": "Milio",
-       "k": 1,
-       "d": 3,
-       "a": 6,
-       "win": false,
-       "cs": 27,
-       "pos": "UTILITY",
-       "lp": -30
       }
      ],
      "fuenf": [
