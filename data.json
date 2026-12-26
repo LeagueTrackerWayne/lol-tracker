@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 20:05",
+ "updated": "2026-12-26 20:20",
  "personen": [
   {
    "name": "Wayne",
@@ -374,11 +374,24 @@
       null
      ],
      "flex": [
-      "SILVER I",
-      7,
+      "SILVER II",
+      97,
       null
      ],
      "spiele": [
+      {
+       "t": 1798312519841,
+       "dur": 1691,
+       "q": "Flex",
+       "champ": "Zyra",
+       "k": 8,
+       "d": 10,
+       "a": 1,
+       "win": false,
+       "cs": 179,
+       "pos": "JUNGLE",
+       "wechsel": true
+      },
       {
        "t": 1798148592315,
        "dur": 1763,
