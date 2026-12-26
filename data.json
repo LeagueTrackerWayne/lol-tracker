@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 15:55",
+ "updated": "2026-12-26 16:35",
  "personen": [
   {
    "name": "Wayne",
@@ -19,6 +19,18 @@
       "2027-01-23"
      ],
      "spiele": [
+      {
+       "t": 1798299181544,
+       "dur": 1761,
+       "q": "5er-Rangliste",
+       "champ": "Lulu",
+       "k": 0,
+       "d": 6,
+       "a": 6,
+       "win": false,
+       "cs": 29,
+       "pos": "UTILITY"
+      },
       {
        "t": 1798255611049,
        "dur": 1755,
