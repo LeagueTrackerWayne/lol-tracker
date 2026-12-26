@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 03:50",
+ "updated": "2026-12-26 04:30",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND III",
-      36,
+      62,
       "2027-01-23"
      ],
      "spiele": [
+      {
+       "t": 1798255611049,
+       "dur": 1755,
+       "q": "Flex",
+       "champ": "Soraka",
+       "k": 1,
+       "d": 5,
+       "a": 15,
+       "win": true,
+       "cs": 20,
+       "pos": "UTILITY",
+       "lp": 26
+      },
       {
        "t": 1798253218875,
        "dur": 1703,
@@ -82,19 +95,6 @@
        "cs": 28,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1798230651188,
-       "dur": 1430,
-       "q": "Flex",
-       "champ": "Mel",
-       "k": 4,
-       "d": 5,
-       "a": 3,
-       "win": false,
-       "cs": 60,
-       "pos": "UTILITY",
-       "lp": -13
       },
       {
        "t": 1798153974539,
