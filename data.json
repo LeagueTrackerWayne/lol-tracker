@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-26",
- "updated": "2026-12-26 22:20",
+ "updated": "2026-12-26 22:55",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND III",
-      88,
+      74,
       "2027-01-23"
      ],
      "spiele": [
+      {
+       "t": 1798321962564,
+       "dur": 1751,
+       "q": "Flex",
+       "champ": "Shen",
+       "k": 4,
+       "d": 5,
+       "a": 9,
+       "win": false,
+       "cs": 33,
+       "pos": "UTILITY",
+       "lp": -14
+      },
       {
        "t": 1798319903988,
        "dur": 1681,
@@ -102,18 +115,6 @@
        "a": 10,
        "win": true,
        "cs": 29,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1798238656370,
-       "dur": 1792,
-       "q": "Flex",
-       "champ": "Nautilus",
-       "k": 2,
-       "d": 4,
-       "a": 15,
-       "win": false,
-       "cs": 30,
        "pos": "UTILITY"
       },
       {
