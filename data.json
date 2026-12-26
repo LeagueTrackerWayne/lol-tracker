@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-27",
- "updated": "2026-12-27 00:00",
+ "updated": "2026-12-27 00:35",
  "personen": [
   {
    "name": "Wayne",
@@ -179,18 +179,6 @@
        "a": 10,
        "win": false,
        "cs": 50,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1797722209242,
-       "dur": 1625,
-       "q": "5er-Rangliste",
-       "champ": "Maokai",
-       "k": 6,
-       "d": 6,
-       "a": 18,
-       "win": true,
-       "cs": 43,
        "pos": "UTILITY"
       }
      ],
