@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-27",
- "updated": "2026-12-27 01:50",
+ "updated": "2026-12-27 02:05",
  "personen": [
   {
    "name": "Wayne",
@@ -400,18 +400,6 @@
        "a": 7,
        "win": false,
        "cs": 249,
-       "pos": "JUNGLE"
-      },
-      {
-       "t": 1797728684832,
-       "dur": 1970,
-       "q": "5er-Rangliste",
-       "champ": "Zyra",
-       "k": 9,
-       "d": 3,
-       "a": 8,
-       "win": false,
-       "cs": 231,
        "pos": "JUNGLE"
       }
      ],
