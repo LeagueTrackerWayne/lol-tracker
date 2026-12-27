@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-27",
- "updated": "2026-12-27 00:35",
+ "updated": "2026-12-27 01:15",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND III",
-      74,
-      "2027-01-23"
+      99,
+      "2027-01-24"
      ],
      "spiele": [
+      {
+       "t": 1798330383246,
+       "dur": 1658,
+       "q": "Flex",
+       "champ": "Braum",
+       "k": 3,
+       "d": 2,
+       "a": 21,
+       "win": true,
+       "cs": 32,
+       "pos": "UTILITY",
+       "lp": 25
+      },
       {
        "t": 1798321962564,
        "dur": 1751,
@@ -103,18 +116,6 @@
        "a": 17,
        "win": true,
        "cs": 28,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1798240610739,
-       "dur": 1430,
-       "q": "Flex",
-       "champ": "Senna",
-       "k": 8,
-       "d": 4,
-       "a": 10,
-       "win": true,
-       "cs": 29,
        "pos": "UTILITY"
       },
       {
