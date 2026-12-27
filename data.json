@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-27",
- "updated": "2026-12-27 02:05",
+ "updated": "2026-12-27 02:20",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND III",
-      84,
+      69,
       "2027-01-24"
      ],
      "spiele": [
+      {
+       "t": 1798334403700,
+       "dur": 1593,
+       "q": "Flex",
+       "champ": "Yuumi",
+       "k": 0,
+       "d": 6,
+       "a": 17,
+       "win": false,
+       "cs": 18,
+       "pos": "UTILITY",
+       "lp": -15
+      },
       {
        "t": 1798332567441,
        "dur": 1754,
@@ -93,18 +106,6 @@
        "a": 6,
        "win": false,
        "cs": 29,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1798255611049,
-       "dur": 1755,
-       "q": "Flex",
-       "champ": "Soraka",
-       "k": 1,
-       "d": 5,
-       "a": 15,
-       "win": true,
-       "cs": 20,
        "pos": "UTILITY"
       },
       {
