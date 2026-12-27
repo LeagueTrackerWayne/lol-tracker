@@ -1,7 +1,7 @@
 {
  "version": 3,
- "asOf": "2026-12-27",
- "updated": "2026-12-27 17:35",
+ "asOf": "2026-12-28",
+ "updated": "2026-12-28 00:25",
  "personen": [
   {
    "name": "Wayne",
@@ -204,56 +204,7 @@
       94,
       "2027-01-17"
      ],
-     "spiele": [
-      {
-       "t": 1797802502207,
-       "dur": 1898,
-       "q": "Flex",
-       "champ": "Blitzcrank",
-       "k": 2,
-       "d": 4,
-       "a": 27,
-       "win": true,
-       "cs": 21,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1797799839012,
-       "dur": 1536,
-       "q": "Flex",
-       "champ": "Braum",
-       "k": 0,
-       "d": 2,
-       "a": 17,
-       "win": true,
-       "cs": 22,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1797798035326,
-       "dur": 1174,
-       "q": "Flex",
-       "champ": "Amumu",
-       "k": 0,
-       "d": 3,
-       "a": 7,
-       "win": false,
-       "cs": 31,
-       "pos": "UTILITY"
-      },
-      {
-       "t": 1797796151762,
-       "dur": 1850,
-       "q": "Flex",
-       "champ": "Poppy",
-       "k": 6,
-       "d": 4,
-       "a": 19,
-       "win": true,
-       "cs": 33,
-       "pos": "UTILITY"
-      }
-     ],
+     "spiele": [],
      "fuenf": [
       "MASTER I",
       6,
@@ -271,7 +222,7 @@
      "flex": [
       "DIAMOND III",
       55,
-      "2026-12-27"
+      "2026-12-28"
      ],
      "spiele": [],
      "id": "unkelwayne#TÜV"
