@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-30",
- "updated": "2026-12-30 00:00",
+ "updated": "2026-12-30 00:14",
  "personen": [
   {
    "name": "Wayne",
@@ -249,7 +249,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      93,
+      74,
       null
      ],
      "flex": [
@@ -258,6 +258,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1798585926905,
+       "dur": 1940,
+       "q": "Solo/Duo",
+       "champ": "Ivern",
+       "k": 2,
+       "d": 7,
+       "a": 4,
+       "win": false,
+       "cs": 35,
+       "pos": "UTILITY",
+       "lp": -19
+      },
       {
        "t": 1798583176592,
        "dur": 1779,
@@ -319,18 +332,6 @@
        "a": 2,
        "win": false,
        "cs": 262,
-       "pos": "BOTTOM"
-      },
-      {
-       "t": 1798146359418,
-       "dur": 1159,
-       "q": "Solo/Duo",
-       "champ": "Irelia",
-       "k": 3,
-       "d": 8,
-       "a": 2,
-       "win": false,
-       "cs": 139,
        "pos": "BOTTOM"
       }
      ],
