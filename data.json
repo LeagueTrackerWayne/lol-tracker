@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-29",
- "updated": "2026-12-29 21:09",
+ "updated": "2026-12-29 21:59",
  "personen": [
   {
    "name": "Wayne",
@@ -249,7 +249,7 @@
      "n": "Fides Int Iterum",
      "solo": [
       "PLATINUM IV",
-      30,
+      51,
       null
      ],
      "flex": [
@@ -258,6 +258,19 @@
       null
      ],
      "spiele": [
+      {
+       "t": 1798577978433,
+       "dur": 1461,
+       "q": "Solo/Duo",
+       "champ": "Swain",
+       "k": 9,
+       "d": 9,
+       "a": 14,
+       "win": true,
+       "cs": 49,
+       "pos": "UTILITY",
+       "lp": 21
+      },
       {
        "t": 1798312519841,
        "dur": 1691,
