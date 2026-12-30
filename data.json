@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-31",
- "updated": "2026-12-31 00:40",
+ "updated": "2026-12-31 00:50",
  "personen": [
   {
    "name": "Wayne",
@@ -196,9 +196,9 @@
       null
      ],
      "flex": [
-      "DIAMOND IV",
-      25,
-      "2026-12-31"
+      "EMERALD I",
+      75,
+      null
      ],
      "spiele": [],
      "id": "unkelwayne#TÜV"
