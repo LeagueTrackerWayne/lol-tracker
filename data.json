@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-31",
- "updated": "2026-12-31 15:20",
+ "updated": "2026-12-31 15:50",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND II",
-      25,
+      49,
       "2027-01-28"
      ],
      "spiele": [
+      {
+       "t": 1798728435581,
+       "dur": 1619,
+       "q": "Flex",
+       "champ": "Alistar",
+       "k": 2,
+       "d": 3,
+       "a": 18,
+       "win": true,
+       "cs": 18,
+       "pos": "UTILITY",
+       "lp": 24
+      },
       {
        "t": 1798723354886,
        "dur": 1840,
@@ -70,31 +83,6 @@
        "cs": 31,
        "pos": "UTILITY",
        "lp": 24
-      },
-      {
-       "t": 1798669640055,
-       "dur": 1710,
-       "q": "Flex",
-       "champ": "Thresh",
-       "k": 0,
-       "d": 5,
-       "a": 15,
-       "win": false,
-       "cs": 34,
-       "pos": "UTILITY",
-       "lp": -16
-      },
-      {
-       "t": 1798302851110,
-       "dur": 2693,
-       "q": "5er-Rangliste",
-       "champ": "Nautilus",
-       "k": 4,
-       "d": 10,
-       "a": 36,
-       "win": false,
-       "cs": 36,
-       "pos": "UTILITY"
       },
       {
        "t": 1798153974539,
