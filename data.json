@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-31",
- "updated": "2026-12-31 00:50",
+ "updated": "2026-12-31 01:20",
  "personen": [
   {
    "name": "Wayne",
@@ -14,11 +14,24 @@
       "2027-01-08"
      ],
      "flex": [
-      "DIAMOND III",
-      93,
+      "DIAMOND II",
+      17,
       "2027-01-28"
      ],
      "spiele": [
+      {
+       "t": 1798676283244,
+       "dur": 1587,
+       "q": "Flex",
+       "champ": "Nautilus",
+       "k": 1,
+       "d": 8,
+       "a": 25,
+       "win": true,
+       "cs": 11,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1798673910678,
        "dur": 2232,
@@ -70,19 +83,6 @@
        "cs": 44,
        "pos": "UTILITY",
        "lp": -16
-      },
-      {
-       "t": 1798419287832,
-       "dur": 1512,
-       "q": "Flex",
-       "champ": "Yuumi",
-       "k": 2,
-       "d": 1,
-       "a": 20,
-       "win": true,
-       "cs": 16,
-       "pos": "UTILITY",
-       "lp": 24
       },
       {
        "t": 1798302851110,
