@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2026-12-31",
- "updated": "2026-12-31 15:50",
+ "updated": "2026-12-31 16:40",
  "personen": [
   {
    "name": "Wayne",
@@ -15,10 +15,23 @@
      ],
      "flex": [
       "DIAMOND II",
-      49,
+      33,
       "2027-01-28"
      ],
      "spiele": [
+      {
+       "t": 1798731452494,
+       "dur": 1743,
+       "q": "Flex",
+       "champ": "Pantheon",
+       "k": 4,
+       "d": 11,
+       "a": 8,
+       "win": false,
+       "cs": 53,
+       "pos": "UTILITY",
+       "lp": -16
+      },
       {
        "t": 1798728435581,
        "dur": 1619,
@@ -70,19 +83,6 @@
        "cs": 11,
        "pos": "UTILITY",
        "wechsel": true
-      },
-      {
-       "t": 1798673910678,
-       "dur": 2232,
-       "q": "Flex",
-       "champ": "Milio",
-       "k": 0,
-       "d": 10,
-       "a": 28,
-       "win": true,
-       "cs": 31,
-       "pos": "UTILITY",
-       "lp": 24
       },
       {
        "t": 1798153974539,
