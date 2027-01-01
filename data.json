@@ -1,7 +1,7 @@
 {
  "version": 3,
- "asOf": "2026-12-31",
- "updated": "2026-12-31 18:30",
+ "asOf": "2027-01-02",
+ "updated": "2027-01-02 00:00",
  "personen": [
   {
    "name": "Wayne",
@@ -15,85 +15,70 @@
      ],
      "flex": [
       "DIAMOND II",
-      33,
-      "2027-01-28"
+      66,
+      "2027-01-29"
      ],
      "spiele": [
       {
-       "t": 1798731452494,
-       "dur": 1743,
+       "t": 1798843201624,
+       "dur": 1877,
        "q": "Flex",
-       "champ": "Pantheon",
-       "k": 4,
-       "d": 11,
-       "a": 8,
-       "win": false,
-       "cs": 53,
+       "champ": "Braum",
+       "k": 3,
+       "d": 4,
+       "a": 26,
+       "win": true,
+       "cs": 21,
        "pos": "UTILITY",
-       "lp": -16
+       "lp": 33,
+       "lpn": 5
       },
       {
-       "t": 1798728435581,
-       "dur": 1619,
+       "t": 1798841072163,
+       "dur": 1648,
        "q": "Flex",
        "champ": "Alistar",
-       "k": 2,
-       "d": 3,
-       "a": 18,
-       "win": true,
-       "cs": 18,
-       "pos": "UTILITY",
-       "lp": 24
-      },
-      {
-       "t": 1798723354886,
-       "dur": 1840,
-       "q": "Flex",
-       "champ": "Morgana",
-       "k": 2,
+       "k": 0,
        "d": 5,
-       "a": 7,
+       "a": 2,
        "win": false,
-       "cs": 188,
-       "pos": "JUNGLE",
-       "lp": -16
+       "cs": 40,
+       "pos": "UTILITY"
       },
       {
-       "t": 1798721223575,
-       "dur": 1641,
+       "t": 1798835501186,
+       "dur": 1837,
        "q": "Flex",
-       "champ": "Maokai",
-       "k": 2,
-       "d": 7,
-       "a": 11,
-       "win": true,
-       "cs": 168,
-       "pos": "JUNGLE",
-       "lp": 24
+       "champ": "Blitzcrank",
+       "k": 3,
+       "d": 9,
+       "a": 12,
+       "win": false,
+       "cs": 22,
+       "pos": "UTILITY"
       },
       {
-       "t": 1798676283244,
-       "dur": 1587,
+       "t": 1798832526032,
+       "dur": 1379,
        "q": "Flex",
        "champ": "Nautilus",
-       "k": 1,
-       "d": 8,
-       "a": 25,
+       "k": 4,
+       "d": 5,
+       "a": 21,
        "win": true,
-       "cs": 11,
-       "pos": "UTILITY",
-       "wechsel": true
+       "cs": 29,
+       "pos": "UTILITY"
       },
       {
-       "t": 1798153974539,
-       "dur": 2022,
-       "q": "Solo/Duo",
-       "champ": "Morgana",
-       "k": 2,
-       "d": 5,
-       "a": 17,
-       "win": false,
-       "cs": 75,
+       "t": 1798830479498,
+       "dur": 1839,
+       "q": "Flex",
+       "champ": "Yuumi",
+       "k": 0,
+       "d": 2,
+       "a": 15,
+       "win": true,
+       "cs": 16,
        "pos": "UTILITY"
       }
      ],
@@ -111,32 +96,7 @@
       0,
       "2027-01-15"
      ],
-     "spiele": [
-      {
-       "t": 1798160552678,
-       "dur": 1784,
-       "q": "Solo/Duo",
-       "champ": "Malphite",
-       "k": 2,
-       "d": 10,
-       "a": 5,
-       "win": false,
-       "cs": 190,
-       "pos": "JUNGLE"
-      },
-      {
-       "t": 1798158324080,
-       "dur": 2077,
-       "q": "Solo/Duo",
-       "champ": "Nocturne",
-       "k": 6,
-       "d": 9,
-       "a": 6,
-       "win": false,
-       "cs": 250,
-       "pos": "JUNGLE"
-      }
-     ],
+     "spiele": [],
      "fuenf": [
       "MASTER I",
       35,
@@ -187,11 +147,25 @@
       "2027-01-11"
      ],
      "flex": [
-      "DIAMOND IV",
-      90,
-      "2027-01-08"
+      "DIAMOND III",
+      20,
+      "2027-01-15"
      ],
-     "spiele": [],
+     "spiele": [
+      {
+       "t": 1798838523484,
+       "dur": 1965,
+       "q": "Flex",
+       "champ": "Nami",
+       "k": 6,
+       "d": 3,
+       "a": 22,
+       "win": true,
+       "cs": 29,
+       "pos": "UTILITY",
+       "wechsel": true
+      }
+     ],
      "id": "galastadt#euw"
     },
     {
@@ -285,18 +259,6 @@
        "win": false,
        "cs": 179,
        "pos": "JUNGLE"
-      },
-      {
-       "t": 1798148592315,
-       "dur": 1763,
-       "q": "Solo/Duo",
-       "champ": "Irelia",
-       "k": 10,
-       "d": 10,
-       "a": 2,
-       "win": false,
-       "cs": 262,
-       "pos": "BOTTOM"
       }
      ],
      "id": "Fides Int Iterum#VULT"
