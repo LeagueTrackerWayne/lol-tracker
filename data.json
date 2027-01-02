@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2027-01-02",
- "updated": "2027-01-02 01:30",
+ "updated": "2027-01-02 02:25",
  "personen": [
   {
    "name": "Wayne",
@@ -19,6 +19,19 @@
       "2027-01-29"
      ],
      "spiele": [
+      {
+       "t": 1798852980234,
+       "dur": 1772,
+       "q": "5er-Rangliste",
+       "champ": "Yuumi",
+       "k": 1,
+       "d": 4,
+       "a": 9,
+       "win": false,
+       "cs": 20,
+       "pos": "UTILITY",
+       "lp": -46
+      },
       {
        "t": 1798849508811,
        "dur": 1925,
@@ -108,7 +121,7 @@
      ],
      "fuenf": [
       "PLATINUM I",
-      75,
+      29,
       null
      ],
      "id": "yaui#lol"
