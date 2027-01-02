@@ -1,7 +1,7 @@
 {
  "version": 3,
  "asOf": "2027-01-02",
- "updated": "2027-01-02 02:25",
+ "updated": "2027-01-02 03:15",
  "personen": [
   {
    "name": "Wayne",
@@ -19,6 +19,19 @@
       "2027-01-29"
      ],
      "spiele": [
+      {
+       "t": 1798855835766,
+       "dur": 2048,
+       "q": "5er-Rangliste",
+       "champ": "Sona",
+       "k": 0,
+       "d": 5,
+       "a": 16,
+       "win": false,
+       "cs": 30,
+       "pos": "UTILITY",
+       "wechsel": true
+      },
       {
        "t": 1798852980234,
        "dur": 1772,
@@ -120,8 +133,8 @@
       }
      ],
      "fuenf": [
-      "PLATINUM I",
-      29,
+      "PLATINUM II",
+      78,
       null
      ],
      "id": "yaui#lol"
